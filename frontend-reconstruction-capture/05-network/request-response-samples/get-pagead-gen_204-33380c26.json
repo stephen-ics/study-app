@@ -1,0 +1,23 @@
+{
+  "method": "GET",
+  "path": "/pagead/gen_204",
+  "queryParamNames": [
+    "id",
+    "type",
+    "name",
+    "proto"
+  ],
+  "statuses": [
+    204
+  ],
+  "relatedRoutes": [
+    "unknown"
+  ],
+  "requestBody": null,
+  "responseBody": null,
+  "responseSchema": null,
+  "authRequirement": "unknown; captured in browser context without storing token",
+  "pagination": "observed hint",
+  "sortingFiltering": "observed hint",
+  "uploadDownload": "not observed"
+}

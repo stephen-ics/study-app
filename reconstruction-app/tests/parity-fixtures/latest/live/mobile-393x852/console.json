@@ -1,0 +1,302 @@
+[
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "error",
+    "text": "[ERROR] 15:54.330 AuthClass - No current user"
+  },
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "error",
+    "text": "[ERROR] 15:54.552 AuthClass - No current user"
+  },
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "warning",
+    "text": "Missing character from exported characters list:  Ã Regular Konnect"
+  },
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "warning",
+    "text": "Missing character from exported characters list:  Ã Regular Konnect"
+  },
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "error",
+    "text": "Dock elements are not found in the DOM."
+  },
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "error",
+    "text": "[ERROR] 16:08.343 AuthClass - No current user"
+  },
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "warning",
+    "text": "Missing character from exported characters list:  Ã Regular Konnect"
+  },
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "warning",
+    "text": "Missing character from exported characters list:  Ã Regular Konnect"
+  },
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "error",
+    "text": "Dock elements are not found in the DOM."
+  },
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "log",
+    "text": "Failed to request wake lock: NotAllowedError, Wake Lock permission request denied"
+  },
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "error",
+    "text": "[ERROR] 16:13.943 AuthClass - No current user"
+  },
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "warning",
+    "text": "Missing character from exported characters list:  Ã Regular Konnect"
+  },
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "warning",
+    "text": "Missing character from exported characters list:  Ã Regular Konnect"
+  },
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "error",
+    "text": "Dock elements are not found in the DOM."
+  },
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "error",
+    "text": "[ERROR] 16:18.808 AuthClass - No current user"
+  },
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "warning",
+    "text": "Missing character from exported characters list:  Ã Regular Konnect"
+  },
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "warning",
+    "text": "Missing character from exported characters list:  Ã Regular Konnect"
+  },
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "error",
+    "text": "Dock elements are not found in the DOM."
+  },
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "error",
+    "text": "[ERROR] 16:23.641 AuthClass - No current user"
+  },
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "warning",
+    "text": "Missing character from exported characters list:  Ã Regular Konnect"
+  },
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "warning",
+    "text": "Missing character from exported characters list:  Ã Regular Konnect"
+  },
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "error",
+    "text": "Dock elements are not found in the DOM."
+  },
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "error",
+    "text": "[ERROR] 16:28.439 AuthClass - No current user"
+  },
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "warning",
+    "text": "Missing character from exported characters list:  Ã Regular Konnect"
+  },
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "warning",
+    "text": "Missing character from exported characters list:  Ã Regular Konnect"
+  },
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "error",
+    "text": "Dock elements are not found in the DOM."
+  },
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "error",
+    "text": "[ERROR] 16:33.271 AuthClass - No current user"
+  },
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "warning",
+    "text": "Missing character from exported characters list:  Ã Regular Konnect"
+  },
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "warning",
+    "text": "Missing character from exported characters list:  Ã Regular Konnect"
+  },
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "error",
+    "text": "Dock elements are not found in the DOM."
+  },
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "error",
+    "text": "[ERROR] 16:38.105 AuthClass - No current user"
+  },
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "warning",
+    "text": "Missing character from exported characters list:  Ã Regular Konnect"
+  },
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "warning",
+    "text": "Missing character from exported characters list:  Ã Regular Konnect"
+  },
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "error",
+    "text": "Dock elements are not found in the DOM."
+  },
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "error",
+    "text": "[ERROR] 16:42.875 AuthClass - No current user"
+  },
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "warning",
+    "text": "Missing character from exported characters list:  Ã Regular Konnect"
+  },
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "warning",
+    "text": "Missing character from exported characters list:  Ã Regular Konnect"
+  },
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "error",
+    "text": "Dock elements are not found in the DOM."
+  },
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "error",
+    "text": "[ERROR] 16:47.722 AuthClass - No current user"
+  },
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "warning",
+    "text": "Missing character from exported characters list:  Ã Regular Konnect"
+  },
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "warning",
+    "text": "Missing character from exported characters list:  Ã Regular Konnect"
+  },
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "error",
+    "text": "Dock elements are not found in the DOM."
+  },
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "error",
+    "text": "[ERROR] 16:52.737 AuthClass - No current user"
+  },
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "warning",
+    "text": "Missing character from exported characters list:  Ã Regular Konnect"
+  },
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "warning",
+    "text": "Missing character from exported characters list:  Ã Regular Konnect"
+  },
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "error",
+    "text": "Dock elements are not found in the DOM."
+  },
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "error",
+    "text": "[ERROR] 16:57.538 AuthClass - No current user"
+  },
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "warning",
+    "text": "Missing character from exported characters list:  Ã Regular Konnect"
+  },
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "warning",
+    "text": "Missing character from exported characters list:  Ã Regular Konnect"
+  },
+  {
+    "target": "live",
+    "viewport": "mobile-393x852",
+    "type": "error",
+    "text": "Dock elements are not found in the DOM."
+  }
+]

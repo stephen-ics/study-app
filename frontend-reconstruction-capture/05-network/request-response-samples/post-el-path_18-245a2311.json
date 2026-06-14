@@ -1,0 +1,66 @@
+{
+  "method": "POST",
+  "path": "/el/path_18",
+  "queryParamNames": [],
+  "statuses": [
+    204
+  ],
+  "relatedRoutes": [
+    "unknown"
+  ],
+  "requestBody": {
+    "kind": "json",
+    "shape": {
+      "type": "array",
+      "lengthObserved": 30,
+      "items": {
+        "type": "null",
+        "nullable": true
+      }
+    },
+    "sample": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      1780789459240,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      0,
+      [
+        null,
+        null,
+        [
+          5864010194467411
+        ]
+      ]
+    ]
+  },
+  "responseBody": null,
+  "responseSchema": null,
+  "authRequirement": "unknown; captured in browser context without storing token",
+  "pagination": "not observed",
+  "sortingFiltering": "observed hint",
+  "uploadDownload": "not observed"
+}

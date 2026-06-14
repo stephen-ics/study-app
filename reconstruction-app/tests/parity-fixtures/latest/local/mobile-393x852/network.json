@@ -1,0 +1,4506 @@
+{
+  "requests": [
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "document",
+      "url": "http://127.0.0.1:5180/p"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/@vite/client"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/main.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/@react-refresh"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react-dom_client.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react-router-dom.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/app/App.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/styles/global.css?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/vite/dist/client/env.mjs"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react-CZunmVaX.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/ErrorBoundary.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/routes/PomodoroRoute.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/lucide-react.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/api/client.ts?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/ClockWidget.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/Dock.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/FocusPanel.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/Modal.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/ProfileRail.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/SpotifyWidget.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/TimerPanel.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/ToastStack.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/TopUtilityBar.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/WelcomeOverlay.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/WorkspacePanel.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/WorkspaceScene.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/fixtures/appData.ts?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/lib/persistence.ts"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react-dom.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/lib/time.ts"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/assets/lofi-room.webp?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/assets/music-thumb-1.jpg?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/assets/music-thumb-2.jpg?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/assets/spotify-cover.jpg?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/assets/theme-classroom.webp?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/assets/theme-desk.webp?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/assets/theme-window.webp?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/mocks/browser.ts?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/msw_browser.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/mocks/handlers.ts?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/msw.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/storeResponseCookies-Bg_K5QEg.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "url": "http://127.0.0.1:5180/src/assets/lofi-room.webp"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "url": "http://127.0.0.1:5180/src/assets/theme-classroom.webp"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "url": "http://127.0.0.1:5180/src/assets/theme-window.webp"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "url": "http://127.0.0.1:5180/src/assets/theme-desk.webp"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "url": "http://127.0.0.1:5180/src/assets/spotify-cover.jpg"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "url": "http://127.0.0.1:5180/src/assets/music-thumb-1.jpg"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "url": "http://127.0.0.1:5180/src/assets/music-thumb-2.jpg"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "font",
+      "url": "http://127.0.0.1:5180/src/assets/fonts/geist-bold.woff2"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "font",
+      "url": "http://127.0.0.1:5180/src/assets/fonts/geist-regular.woff2"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "font",
+      "url": "http://127.0.0.1:5180/src/assets/fonts/karla-regular.woff2"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/User?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/Stats?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/Tag?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/FocusEntry?owner=[REDACTED]&startDate=[REDACTED]&endDate=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/Pref?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/Space?owner=[REDACTED]&uid=[REDACTED]&n=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/LiveBg?owner=[REDACTED]&n=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/User?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/Stats?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/Tag?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/FocusEntry?owner=[REDACTED]&startDate=[REDACTED]&endDate=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/Pref?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/Space?owner=[REDACTED]&uid=[REDACTED]&n=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/LiveBg?owner=[REDACTED]&n=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "document",
+      "url": "http://127.0.0.1:5180/p"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/@vite/client"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/main.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/@react-refresh"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react-dom_client.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react-router-dom.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/app/App.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/styles/global.css?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/vite/dist/client/env.mjs"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react-CZunmVaX.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/ErrorBoundary.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/routes/PomodoroRoute.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/lucide-react.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/api/client.ts?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/ClockWidget.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/Dock.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/FocusPanel.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/Modal.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/ProfileRail.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/SpotifyWidget.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/TimerPanel.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/ToastStack.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/TopUtilityBar.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/WelcomeOverlay.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/WorkspacePanel.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/WorkspaceScene.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/fixtures/appData.ts?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/lib/persistence.ts"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react-dom.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/lib/time.ts"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/assets/lofi-room.webp?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/assets/music-thumb-1.jpg?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/assets/music-thumb-2.jpg?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/assets/spotify-cover.jpg?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/assets/theme-classroom.webp?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/assets/theme-desk.webp?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/assets/theme-window.webp?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/mocks/browser.ts?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/msw_browser.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/mocks/handlers.ts?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/msw.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/storeResponseCookies-Bg_K5QEg.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "url": "http://127.0.0.1:5180/src/assets/lofi-room.webp"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "url": "http://127.0.0.1:5180/src/assets/theme-classroom.webp"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "url": "http://127.0.0.1:5180/src/assets/theme-window.webp"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "url": "http://127.0.0.1:5180/src/assets/theme-desk.webp"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "url": "http://127.0.0.1:5180/src/assets/spotify-cover.jpg"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "url": "http://127.0.0.1:5180/src/assets/music-thumb-1.jpg"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "url": "http://127.0.0.1:5180/src/assets/music-thumb-2.jpg"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "font",
+      "url": "http://127.0.0.1:5180/src/assets/fonts/geist-bold.woff2"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "font",
+      "url": "http://127.0.0.1:5180/src/assets/fonts/geist-regular.woff2"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "font",
+      "url": "http://127.0.0.1:5180/src/assets/fonts/karla-regular.woff2"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/User?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/Stats?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/Tag?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/FocusEntry?owner=[REDACTED]&startDate=[REDACTED]&endDate=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/Pref?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/Space?owner=[REDACTED]&uid=[REDACTED]&n=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/LiveBg?owner=[REDACTED]&n=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/User?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/Stats?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/Tag?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/FocusEntry?owner=[REDACTED]&startDate=[REDACTED]&endDate=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/Pref?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/Space?owner=[REDACTED]&uid=[REDACTED]&n=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/LiveBg?owner=[REDACTED]&n=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "document",
+      "url": "http://127.0.0.1:5180/p"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/@vite/client"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/main.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/@react-refresh"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react-dom_client.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react-router-dom.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/app/App.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/styles/global.css?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react-CZunmVaX.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react-dom.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/vite/dist/client/env.mjs"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/ErrorBoundary.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/routes/PomodoroRoute.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/lucide-react.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/api/client.ts?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/ClockWidget.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/Dock.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/FocusPanel.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/Modal.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/ProfileRail.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/SpotifyWidget.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/TimerPanel.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/ToastStack.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/TopUtilityBar.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/WelcomeOverlay.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/WorkspacePanel.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/WorkspaceScene.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/fixtures/appData.ts?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/lib/persistence.ts"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/lib/time.ts"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/assets/lofi-room.webp?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/assets/music-thumb-1.jpg?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/assets/music-thumb-2.jpg?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/assets/spotify-cover.jpg?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/assets/theme-classroom.webp?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/assets/theme-desk.webp?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/assets/theme-window.webp?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/mocks/browser.ts?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/msw_browser.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/mocks/handlers.ts?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/storeResponseCookies-Bg_K5QEg.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/msw.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "url": "http://127.0.0.1:5180/src/assets/lofi-room.webp"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "url": "http://127.0.0.1:5180/src/assets/theme-classroom.webp"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "url": "http://127.0.0.1:5180/src/assets/theme-window.webp"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "url": "http://127.0.0.1:5180/src/assets/theme-desk.webp"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "url": "http://127.0.0.1:5180/src/assets/spotify-cover.jpg"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "url": "http://127.0.0.1:5180/src/assets/music-thumb-1.jpg"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "url": "http://127.0.0.1:5180/src/assets/music-thumb-2.jpg"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "font",
+      "url": "http://127.0.0.1:5180/src/assets/fonts/geist-bold.woff2"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "font",
+      "url": "http://127.0.0.1:5180/src/assets/fonts/geist-regular.woff2"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "font",
+      "url": "http://127.0.0.1:5180/src/assets/fonts/karla-regular.woff2"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/User?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/Stats?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/Tag?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/FocusEntry?owner=[REDACTED]&startDate=[REDACTED]&endDate=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/Pref?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/Space?owner=[REDACTED]&uid=[REDACTED]&n=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/LiveBg?owner=[REDACTED]&n=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/User?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/Stats?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/Tag?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/FocusEntry?owner=[REDACTED]&startDate=[REDACTED]&endDate=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/Pref?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/Space?owner=[REDACTED]&uid=[REDACTED]&n=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/LiveBg?owner=[REDACTED]&n=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "document",
+      "url": "http://127.0.0.1:5180/p"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/@vite/client"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/main.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/@react-refresh"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react-dom_client.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react-router-dom.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/app/App.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/styles/global.css?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react-CZunmVaX.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react-dom.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/vite/dist/client/env.mjs"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/ErrorBoundary.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/routes/PomodoroRoute.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/lucide-react.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/api/client.ts?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/ClockWidget.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/Dock.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/FocusPanel.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/Modal.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/ProfileRail.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/SpotifyWidget.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/TimerPanel.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/ToastStack.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/TopUtilityBar.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/WelcomeOverlay.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/WorkspacePanel.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/WorkspaceScene.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/fixtures/appData.ts?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/lib/persistence.ts"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/lib/time.ts"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/assets/lofi-room.webp?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/assets/music-thumb-1.jpg?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/assets/music-thumb-2.jpg?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/assets/spotify-cover.jpg?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/assets/theme-classroom.webp?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/assets/theme-desk.webp?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/assets/theme-window.webp?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/mocks/browser.ts?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/msw_browser.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/mocks/handlers.ts?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/storeResponseCookies-Bg_K5QEg.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/msw.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "url": "http://127.0.0.1:5180/src/assets/lofi-room.webp"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "url": "http://127.0.0.1:5180/src/assets/theme-classroom.webp"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "url": "http://127.0.0.1:5180/src/assets/theme-window.webp"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "url": "http://127.0.0.1:5180/src/assets/theme-desk.webp"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "url": "http://127.0.0.1:5180/src/assets/spotify-cover.jpg"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "url": "http://127.0.0.1:5180/src/assets/music-thumb-1.jpg"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "url": "http://127.0.0.1:5180/src/assets/music-thumb-2.jpg"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "font",
+      "url": "http://127.0.0.1:5180/src/assets/fonts/geist-bold.woff2"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "font",
+      "url": "http://127.0.0.1:5180/src/assets/fonts/geist-regular.woff2"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "font",
+      "url": "http://127.0.0.1:5180/src/assets/fonts/karla-regular.woff2"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/User?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/Stats?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/Tag?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/FocusEntry?owner=[REDACTED]&startDate=[REDACTED]&endDate=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/Pref?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/Space?owner=[REDACTED]&uid=[REDACTED]&n=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/LiveBg?owner=[REDACTED]&n=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/User?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/Stats?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/Tag?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/FocusEntry?owner=[REDACTED]&startDate=[REDACTED]&endDate=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/Pref?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/Space?owner=[REDACTED]&uid=[REDACTED]&n=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "url": "http://127.0.0.1:5180/dev/LiveBg?owner=[REDACTED]&n=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "document",
+      "url": "http://127.0.0.1:5180/p"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/@vite/client"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/main.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/@react-refresh"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react-dom_client.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react-router-dom.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/app/App.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/styles/global.css?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react-CZunmVaX.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react-dom.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/vite/dist/client/env.mjs"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/ErrorBoundary.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/routes/PomodoroRoute.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/lucide-react.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/api/client.ts?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/ClockWidget.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/Dock.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/FocusPanel.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/Modal.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/ProfileRail.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/SpotifyWidget.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/TimerPanel.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/ToastStack.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/TopUtilityBar.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/WelcomeOverlay.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "url": "http://127.0.0.1:5180/src/components/WorkspacePanel.tsx?t=[REDACTED]"
+    }
+  ],
+  "responses": [
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "document",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/p"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/main.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/@vite/client"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/@react-refresh"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/vite/dist/client/env.mjs"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react-CZunmVaX.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/app/App.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/styles/global.css?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/ErrorBoundary.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/routes/PomodoroRoute.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react-router-dom.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react-dom_client.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/api/client.ts?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/ClockWidget.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/Dock.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/FocusPanel.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/Modal.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/ProfileRail.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/SpotifyWidget.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/TimerPanel.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/ToastStack.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/WorkspacePanel.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/fixtures/appData.ts?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/TopUtilityBar.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/WelcomeOverlay.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/lib/time.ts"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/WorkspaceScene.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react-dom.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/lib/persistence.ts"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/theme-classroom.webp?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/music-thumb-2.jpg?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/theme-desk.webp?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/lofi-room.webp?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/music-thumb-1.jpg?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/spotify-cover.jpg?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/theme-window.webp?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/lucide-react.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/mocks/browser.ts?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/mocks/handlers.ts?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/msw_browser.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/msw.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/storeResponseCookies-Bg_K5QEg.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/lofi-room.webp"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/theme-classroom.webp"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/theme-window.webp"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/theme-desk.webp"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/spotify-cover.jpg"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/music-thumb-1.jpg"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/music-thumb-2.jpg"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "font",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/fonts/geist-bold.woff2"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "font",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/fonts/geist-regular.woff2"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "font",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/fonts/karla-regular.woff2"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/User?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/Stats?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/Tag?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/FocusEntry?owner=[REDACTED]&startDate=[REDACTED]&endDate=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/Pref?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/Space?owner=[REDACTED]&uid=[REDACTED]&n=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/LiveBg?owner=[REDACTED]&n=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/User?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/Stats?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/Tag?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/FocusEntry?owner=[REDACTED]&startDate=[REDACTED]&endDate=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/Pref?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/Space?owner=[REDACTED]&uid=[REDACTED]&n=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/LiveBg?owner=[REDACTED]&n=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "document",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/p"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/main.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/@react-refresh"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/@vite/client"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/app/App.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react-CZunmVaX.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/vite/dist/client/env.mjs"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/styles/global.css?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/ErrorBoundary.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/routes/PomodoroRoute.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react-router-dom.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/api/client.ts?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react-dom_client.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react-dom.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/ClockWidget.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/Dock.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/SpotifyWidget.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/TimerPanel.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/FocusPanel.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/TopUtilityBar.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/ToastStack.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/Modal.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/WelcomeOverlay.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/ProfileRail.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/WorkspacePanel.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/WorkspaceScene.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/lib/persistence.ts"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/fixtures/appData.ts?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/lib/time.ts"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/lofi-room.webp?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/music-thumb-1.jpg?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/music-thumb-2.jpg?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/theme-classroom.webp?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/spotify-cover.jpg?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/theme-desk.webp?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/theme-window.webp?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/lucide-react.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/mocks/browser.ts?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/mocks/handlers.ts?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/msw_browser.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/msw.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/storeResponseCookies-Bg_K5QEg.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/lofi-room.webp"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/theme-classroom.webp"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/theme-window.webp"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/theme-desk.webp"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/spotify-cover.jpg"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/music-thumb-1.jpg"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/music-thumb-2.jpg"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "font",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/fonts/geist-bold.woff2"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "font",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/fonts/karla-regular.woff2"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "font",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/fonts/geist-regular.woff2"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/User?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/Stats?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/Tag?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/FocusEntry?owner=[REDACTED]&startDate=[REDACTED]&endDate=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/Pref?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/Space?owner=[REDACTED]&uid=[REDACTED]&n=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/LiveBg?owner=[REDACTED]&n=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/User?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/Stats?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/Tag?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/FocusEntry?owner=[REDACTED]&startDate=[REDACTED]&endDate=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/Pref?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/Space?owner=[REDACTED]&uid=[REDACTED]&n=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/LiveBg?owner=[REDACTED]&n=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "document",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/p"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/main.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react-dom_client.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react-router-dom.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react-CZunmVaX.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react-dom.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/@react-refresh"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/@vite/client"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/app/App.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/vite/dist/client/env.mjs"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/styles/global.css?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/ErrorBoundary.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/routes/PomodoroRoute.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/lucide-react.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/api/client.ts?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/ClockWidget.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/Dock.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/FocusPanel.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/Modal.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/ProfileRail.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/SpotifyWidget.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/TimerPanel.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/ToastStack.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/WelcomeOverlay.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/TopUtilityBar.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/WorkspaceScene.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/fixtures/appData.ts?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/WorkspacePanel.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/lib/persistence.ts"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/lib/time.ts"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/lofi-room.webp?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/music-thumb-1.jpg?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/music-thumb-2.jpg?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/spotify-cover.jpg?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/theme-classroom.webp?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/theme-desk.webp?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/theme-window.webp?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/mocks/browser.ts?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/msw_browser.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/storeResponseCookies-Bg_K5QEg.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/mocks/handlers.ts?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/msw.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/lofi-room.webp"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/theme-classroom.webp"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/theme-window.webp"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/theme-desk.webp"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/spotify-cover.jpg"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/music-thumb-1.jpg"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/music-thumb-2.jpg"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/User?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/Stats?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/Tag?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/FocusEntry?owner=[REDACTED]&startDate=[REDACTED]&endDate=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/Pref?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/Space?owner=[REDACTED]&uid=[REDACTED]&n=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/LiveBg?owner=[REDACTED]&n=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/User?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/Stats?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/Tag?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/FocusEntry?owner=[REDACTED]&startDate=[REDACTED]&endDate=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "font",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/fonts/geist-bold.woff2"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "font",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/fonts/karla-regular.woff2"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "font",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/fonts/geist-regular.woff2"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/Pref?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/Space?owner=[REDACTED]&uid=[REDACTED]&n=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/LiveBg?owner=[REDACTED]&n=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "document",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/p"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/main.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react-dom_client.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react-router-dom.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react-CZunmVaX.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react-dom.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/@vite/client"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/@react-refresh"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/app/App.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/vite/dist/client/env.mjs"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/styles/global.css?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/ErrorBoundary.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/routes/PomodoroRoute.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/lucide-react.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/api/client.ts?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/ClockWidget.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/Dock.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/FocusPanel.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/SpotifyWidget.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/ProfileRail.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/Modal.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/ToastStack.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/TimerPanel.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/TopUtilityBar.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/WelcomeOverlay.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/lib/persistence.ts"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/WorkspaceScene.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/WorkspacePanel.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/fixtures/appData.ts?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/lib/time.ts"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/lofi-room.webp?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/music-thumb-1.jpg?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/music-thumb-2.jpg?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/spotify-cover.jpg?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/theme-classroom.webp?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/theme-desk.webp?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/theme-window.webp?import=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/mocks/browser.ts?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/msw_browser.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/storeResponseCookies-Bg_K5QEg.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/mocks/handlers.ts?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/msw.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/lofi-room.webp"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/theme-classroom.webp"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/theme-window.webp"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/theme-desk.webp"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/spotify-cover.jpg"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/music-thumb-1.jpg"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "image",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/music-thumb-2.jpg"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "font",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/fonts/karla-regular.woff2"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "font",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/fonts/geist-regular.woff2"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "font",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/assets/fonts/geist-bold.woff2"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/User?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/Stats?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/Tag?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/FocusEntry?owner=[REDACTED]&startDate=[REDACTED]&endDate=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/Pref?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/Space?owner=[REDACTED]&uid=[REDACTED]&n=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/LiveBg?owner=[REDACTED]&n=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/User?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/Stats?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/Tag?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/FocusEntry?owner=[REDACTED]&startDate=[REDACTED]&endDate=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/Pref?owner=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/Space?owner=[REDACTED]&uid=[REDACTED]&n=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "fetch",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/dev/LiveBg?owner=[REDACTED]&n=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "document",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/p"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/main.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react-dom_client.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react-router-dom.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react-CZunmVaX.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/react-dom.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/@react-refresh"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/@vite/client"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/app/App.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/vite/dist/client/env.mjs"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/styles/global.css?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/ErrorBoundary.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/routes/PomodoroRoute.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/node_modules/.vite/deps/lucide-react.js?v=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/api/client.ts?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/ClockWidget.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/Dock.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/FocusPanel.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/Modal.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/ProfileRail.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/ToastStack.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/TimerPanel.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/SpotifyWidget.tsx?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/fixtures/appData.ts?t=[REDACTED]"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/TopUtilityBar.tsx"
+    },
+    {
+      "target": "local",
+      "viewport": "mobile-393x852",
+      "method": "GET",
+      "resourceType": "script",
+      "status": 200,
+      "url": "http://127.0.0.1:5180/src/components/WelcomeOverlay.tsx"
+    }
+  ]
+}

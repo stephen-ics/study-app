@@ -1,0 +1,39 @@
+{
+  "method": "GET",
+  "path": "/dev/s3",
+  "queryParamNames": [
+    "owner",
+    "action"
+  ],
+  "statuses": [
+    200
+  ],
+  "relatedRoutes": [
+    "unknown"
+  ],
+  "requestBody": null,
+  "responseBody": {
+    "kind": "json",
+    "sample": {
+      "success": true,
+      "data": "https://ws-workspace-storage-094019.s3.ap-southeast-1.amazonaws.com/defaults/defaultProfile.jpg$1[REDACTED]$1[REDACTED]$1[REDACTED]$1[REDACTED]$1[REDACTED]$1[REDACTED]$1[REDACTED]$1[REDACTED]$1[REDACTED]$1[REDACTED]"
+    }
+  },
+  "responseSchema": {
+    "type": "object",
+    "properties": {
+      "success": {
+        "type": "boolean",
+        "example": true
+      },
+      "data": {
+        "type": "string",
+        "example": "https://ws-workspace-storage-094019.s3.ap-southeast-1.amazonaws.com/defaults/defaultProfile.jpg$1[REDACTED]$1[REDACTED]$1[REDACTED]$1[REDACTED]$1[REDACTED]$1[REDACTED]$1[REDACTED]$1[REDACTED]$1[REDACTED]$1[REDACTED]"
+      }
+    }
+  },
+  "authRequirement": "unknown; captured in browser context without storing token",
+  "pagination": "not observed",
+  "sortingFiltering": "observed hint",
+  "uploadDownload": "observed hint"
+}

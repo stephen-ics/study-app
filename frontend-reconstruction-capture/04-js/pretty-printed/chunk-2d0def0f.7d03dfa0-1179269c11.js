@@ -1,0 +1,53 @@
+(window["webpackJsonp"]=window["webpackJsonp"]||[]).push([["chunk-2d0def0f"],
+{
+8892:function(e,
+t,
+r){
+"use strict";
+r.r(t);
+var a=function(){
+var e=this,
+t=e._self._c;
+return t("iframe",
+{
+staticStyle:{
+"max-width":"605px",
+"min-width":"325px",
+height:"570px"}
+,
+attrs:{
+src:e.link,
+frameborder:"0",
+allowfullscreen:"",
+scrolling:"no",
+allow:"accelerometer;
+ autoplay;
+ clipboard-write;
+ encrypted-media;
+ gyroscope;
+ picture-in-picture"}
+}
+)}
+,
+i=[],
+n={
+name:"TiktokEmbed",
+props:{
+link:{
+type:String,
+default:"www.wonderspace.app"}
+}
+}
+,
+l=n,
+p=r("2877"),
+c=Object(p["a"])(l,
+a,
+i,
+!1,
+null,
+"a6a13d3e",
+null);
+t["default"]=c.exports}
+}
+]);

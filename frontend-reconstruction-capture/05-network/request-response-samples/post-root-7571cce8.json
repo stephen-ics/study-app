@@ -1,0 +1,103 @@
+{
+  "method": "POST",
+  "path": "/",
+  "queryParamNames": [],
+  "statuses": [
+    200,
+    400
+  ],
+  "relatedRoutes": [
+    "unknown",
+    "https://www.wonderspace.app/p"
+  ],
+  "requestBody": {
+    "kind": "json",
+    "shape": {
+      "type": "object",
+      "properties": {
+        "AuthFlow": {
+          "type": "string",
+          "example": "USER_SRP_AUTH"
+        },
+        "ClientId": {
+          "type": "string",
+          "example": "65g0p7lrn1ap0bui4jo5028lgb"
+        },
+        "AuthParameters": {
+          "type": "object",
+          "properties": {
+            "USERNAME": {
+              "type": "string",
+              "example": "[REDACTED]"
+            },
+            "SRP_A": {
+              "type": "string",
+              "example": "id_26883"
+            }
+          }
+        },
+        "ClientMetadata": {
+          "type": "object",
+          "properties": {}
+        }
+      }
+    },
+    "sample": {
+      "AuthFlow": "[REDACTED]",
+      "ClientId": "65g0p7lrn1ap0bui4jo5028lgb",
+      "AuthParameters": "[REDACTED]",
+      "ClientMetadata": {}
+    }
+  },
+  "responseBody": {
+    "kind": "json",
+    "sample": {
+      "ChallengeName": "[REDACTED]",
+      "ChallengeParameters": {
+        "SALT": "id_26907",
+        "SECRET_BLOCK": "[REDACTED]",
+        "SRP_B": "id_26908",
+        "USERNAME": "id_26884",
+        "USER_ID_FOR_SRP": "id_26884"
+      }
+    }
+  },
+  "responseSchema": {
+    "type": "object",
+    "properties": {
+      "ChallengeName": {
+        "type": "string",
+        "example": "[REDACTED]"
+      },
+      "ChallengeParameters": {
+        "type": "object",
+        "properties": {
+          "SALT": {
+            "type": "string",
+            "example": "id_26907"
+          },
+          "SECRET_BLOCK": {
+            "type": "string",
+            "example": "id_26885/id_26886+FSBUGrF4ExtIPAoCvbOY39GSq+VE0S20Vr0DTGvbE5buZyBX/id_26887+H8cttFPdrYwFtscOWi1ljePz/oWUnJslCjTSquDHLa7Usv/////id_26888/11qqRozUtcLDXZtlx2hLKvNo0t//5jPl2BZyUIycFro2B2ov+rK+BgCeHzyXj2qQPi1wWr4Pu+fwF/id_26889+TFoHvvjn1wa4tcG+id_26890/eKFS/57bzsy5ck5h54Zo2deHioKDje7//NAnvndt5wADIoC9tX9tZlu4X/XVWcUdmHcT+id_26891/t5N2mqYcM40ERFMh0BvXyIqom8qMe4N+NplXF9n5eDBs+/id_26892+ioh/id_26893+id_26894/id_26895+id_26896/PrYUMmBZynm1Z2HvoM+id_26897/id_26898+id_26899+DkvfeNd6O/UY4RKQj7e9W+EjAS+dNx9+hDnjbLUNvry/id_26900+id_26901[REDACTED_LONG_VALUE]id_26902//+mS316eehvbLH7mJ5g+id_26903+RyXZYBv/V01sioIWZ2VMsE/id_26904/id_26905+G3f+sUOyROQU1aEZQIwHb/id_26906"
+          },
+          "SRP_B": {
+            "type": "string",
+            "example": "id_26908"
+          },
+          "USERNAME": {
+            "type": "string",
+            "example": "id_26884"
+          },
+          "USER_ID_FOR_SRP": {
+            "type": "string",
+            "example": "id_26884"
+          }
+        }
+      }
+    }
+  },
+  "authRequirement": "unknown; captured in browser context without storing token",
+  "pagination": "not observed",
+  "sortingFiltering": "observed hint",
+  "uploadDownload": "not observed"
+}

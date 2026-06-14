@@ -1,0 +1,46 @@
+[
+  {
+    "category": "user-facing-message",
+    "value": "Invalid WeakMap key"
+  },
+  {
+    "category": "feature-flag",
+    "value": "CLOSURE_FLAGS"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "about:invalid#zClosurez"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "error"
+  },
+  {
+    "category": "graphql",
+    "value": "?a:document.querySelector('[data-jc="
+  },
+  {
+    "category": "url",
+    "value": "https://"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/pagead/gen_204?id=jca&jc=23&version="
+  },
+  {
+    "category": "graphql",
+    "value": ",function(){zc()})})();function Ac(){var a=Q;try{return a.querySelectorAll("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid listener argument"
+  },
+  {
+    "category": "user-facing-message",
+    "value": ");if(c instanceof M)if(c instanceof M)b=c.g;else throw Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "),a.length===4&&a.reduce(function(c,d){return c&&!isNaN(+d)},!0)&&(a=w(a.map(function(c){return+c})),b.top=a.next().value,b.right=a.next().value,b.bottom=a.next().value,b.left=a.next().value));return b};var Sc=bc();if(Sc==null)throw Error("
+  }
+]

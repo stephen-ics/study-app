@@ -1,0 +1,210 @@
+[
+  {
+    "category": "feature-flag",
+    "value": "CLOSURE_FLAGS"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "));for(let e=0;e<d.length;e++){let f=d[e];Ta[f]===void 0&&(Ta[f]=e)}}}};function Xa(a,b){a.id_734||(a.id_734={});a.id_734.severity=b};let Ya=void 0,Za;function $a(a){if(Za)throw Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ");Za=b=>{q.setTimeout(()=>{a(b)},0)}}function ab(a){if(Za)try{Za(a)}catch(b){throw b.cause=a,b;}}function bb(a){a=Error(a);Xa(a,"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "+(BigInt(b|0)<<BigInt(32)|BigInt(a>>>0)):c=Fb(a,b);return c};function Hb(a,b=`unexpected value ${a}!`){throw Error(b);};const Jb=typeof BigInt==="
+  },
+  {
+    "category": "user-facing-message",
+    "value": ")throw Error();return a}function bc(a){if(a!=null&&typeof a!=="
+  },
+  {
+    "category": "user-facing-message",
+    "value": ")b=new a;else{b=JSON.parse(b);if(!Array.isArray(b))throw Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "}};function Dd(a){var b;Ad===void 0&&(Ad=Bd());a=(b=Ad)?b.createScriptURL(a):a;return new Cd(a)}function Ed(a){if(a instanceof Cd)return a.g;throw Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "error"
+  },
+  {
+    "category": "url",
+    "value": "https://"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "jserror"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "}}function rf(a,b){try{re({m:ye(a instanceof Error?a:Error(String(a))),b:K(b,1)||null,v:J(b,2)||null},"
+  },
+  {
+    "category": "url",
+    "value": "https://pagead2.googlesyndication.com/pagead/ping"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "+a);return a};let sh=(new Date).getTime();var th={mc:0,lc:1,hc:2,ac:3,jc:4,bc:5,kc:6,ec:7,fc:8,Zb:9,dc:10,nc:11};var uh={qc:0,rc:1,oc:2};function vh(a){if(a.g!=0)throw Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ");}var yh=class{constructor(){this.i=new wh(this);this.g=0}resolve(a){vh(this);this.g=1;this.u=a;xh(this.i)}reject(a){vh(this);this.g=2;this.j=a;xh(this.i)}};function xh(a){switch(a.g.g){case 0:break;case 1:a.i&&a.i(a.g.u);break;case 2:a.j&&a.j(a.g.j);break;default:throw Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ");}}var wh=class{constructor(a){this.g=a}then(a,b){if(this.i)throw Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid type: "
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Unknown error"
+  },
+  {
+    "category": "user-facing-message",
+    "value": ";Error.captureStackTrace?Error.captureStackTrace(this,W):this.stack=Error().stack||"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "TagError"
+  },
+  {
+    "category": "feature-flag",
+    "value": "Unhandled AutoGdprFeatureStatus: "
+  },
+  {
+    "category": "storage",
+    "value": "__storage_test__"
+  },
+  {
+    "category": "storage",
+    "value": ");a.g(d,{fromLocalStorage:!0})}),()=>{var d=a.l;try{b.removeItem("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid data-ad-layout value: "
+  },
+  {
+    "category": "user-facing-message",
+    "value": "}return{client:rh(b),plah:c}}throw Error("
+  },
+  {
+    "category": "url",
+    "value": "https://pagead2.googlesyndication.com/pagead/gen_204?id=plmetrics"
+  },
+  {
+    "category": "graphql",
+    "value": "[data-google-query-id]"
+  },
+  {
+    "category": "graphql",
+    "value": "data-google-query-id"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/pagead/js/adsbygoogle.js?client="
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/pagead/js/adsbygoogle_1.js?client="
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/pagead/js/adsbygoogle.js"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/pagead/js/adsbygoogle_1.js"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "onPaidEvent function call failed. Please follow the documentation: https://services.google.com/fh/files/helpcenter/id_765.pdf"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "[Ad Placement API] adBreakDone callback threw an error:"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid cookie name \""
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid cookie value \""
+  },
+  {
+    "category": "user-facing-message",
+    "value": "TrustedResourceUrl href attribute required with rel=\"compression-dictionary\""
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid correlator, ${a}"
+  },
+  {
+    "category": "url",
+    "value": "https://pagead2.googlesyndication.com/pagead/gen_204?id=${b}"
+  },
+  {
+    "category": "url",
+    "value": "https://pagead2.googlesyndication.com/pagead/js/logging_1.js"
+  },
+  {
+    "category": "url",
+    "value": "https://pagead2.googlesyndication.com/pagead/js/err_rep.js"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid input [${a}] not a bit string."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid character code, expected in range [0,25], got: ${c}"
+  },
+  {
+    "category": "url",
+    "value": "https://pagead2.googlesyndication.com/getconfig/abg_1"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Fetch failed with status: ${c.status}"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Error deserializing config: ${e instanceof Error?e.message:String(e)}"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid responsive width from Matched Content slot ${b.google_ad_slot}: ${a}. Please ensure to put this Matched Content slot into a non-zero width div container."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid data-ad-layout-key value: ${f}"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid height: height=${f}"
+  },
+  {
+    "category": "url",
+    "value": "https://googleads.g.doubleclick.net/pagead/managed/dict/${a}/adsbygoogle"
+  },
+  {
+    "category": "url",
+    "value": "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/${a}/slotcar_1${b}.js"
+  },
+  {
+    "category": "url",
+    "value": "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/${a}/show_ads_impl${b}.js"
+  },
+  {
+    "category": "url",
+    "value": "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/${a}/show_ads_impl_with_ama${b}.js"
+  }
+]

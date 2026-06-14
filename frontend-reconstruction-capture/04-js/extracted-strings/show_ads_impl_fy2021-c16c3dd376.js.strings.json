@@ -1,0 +1,6 @@
+[
+  {
+    "category": "skipped",
+    "value": "String extraction skipped: bundle length 529084 exceeds EXTRACT_STRINGS_MAX_BYTES=524288."
+  }
+]

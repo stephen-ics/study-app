@@ -1,0 +1,320 @@
+[
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "error",
+    "text": "[ERROR] 14:46.483 AuthClass - No current user"
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "error",
+    "text": "[ERROR] 14:46.690 AuthClass - No current user"
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "warning",
+    "text": "Missing character from exported characters list:  Ã Regular Konnect"
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "warning",
+    "text": "Missing character from exported characters list:  Ã Regular Konnect"
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "error",
+    "text": "Dock elements are not found in the DOM."
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "warning",
+    "text": "[.WebGL-0x12400514e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Failed to request wake lock: NotAllowedError, Wake Lock permission request denied"
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "error",
+    "text": "[ERROR] 14:57.412 AuthClass - No current user"
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "warning",
+    "text": "Missing character from exported characters list:  Ã Regular Konnect"
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "warning",
+    "text": "Missing character from exported characters list:  Ã Regular Konnect"
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "error",
+    "text": "Dock elements are not found in the DOM."
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "warning",
+    "text": "[.WebGL-0x1240053c400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Failed to request wake lock: NotAllowedError, Wake Lock permission request denied"
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "error",
+    "text": "[ERROR] 15:03.57 AuthClass - No current user"
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "warning",
+    "text": "Missing character from exported characters list:  Ã Regular Konnect"
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "warning",
+    "text": "Missing character from exported characters list:  Ã Regular Konnect"
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "error",
+    "text": "Dock elements are not found in the DOM."
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "error",
+    "text": "[ERROR] 15:07.948 AuthClass - No current user"
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "warning",
+    "text": "Missing character from exported characters list:  Ã Regular Konnect"
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "warning",
+    "text": "Missing character from exported characters list:  Ã Regular Konnect"
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "error",
+    "text": "Dock elements are not found in the DOM."
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "error",
+    "text": "[ERROR] 15:13.51 AuthClass - No current user"
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "warning",
+    "text": "Missing character from exported characters list:  Ã Regular Konnect"
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "warning",
+    "text": "Missing character from exported characters list:  Ã Regular Konnect"
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "error",
+    "text": "Dock elements are not found in the DOM."
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "error",
+    "text": "[ERROR] 15:17.881 AuthClass - No current user"
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "warning",
+    "text": "Missing character from exported characters list:  Ã Regular Konnect"
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "warning",
+    "text": "Missing character from exported characters list:  Ã Regular Konnect"
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "error",
+    "text": "Dock elements are not found in the DOM."
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "error",
+    "text": "[ERROR] 15:22.671 AuthClass - No current user"
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "warning",
+    "text": "Missing character from exported characters list:  Ã Regular Konnect"
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "warning",
+    "text": "Missing character from exported characters list:  Ã Regular Konnect"
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "error",
+    "text": "Dock elements are not found in the DOM."
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "error",
+    "text": "[ERROR] 15:27.517 AuthClass - No current user"
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "warning",
+    "text": "Missing character from exported characters list:  Ã Regular Konnect"
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "warning",
+    "text": "Missing character from exported characters list:  Ã Regular Konnect"
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "error",
+    "text": "Dock elements are not found in the DOM."
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "error",
+    "text": "[ERROR] 15:32.322 AuthClass - No current user"
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "warning",
+    "text": "Missing character from exported characters list:  Ã Regular Konnect"
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "warning",
+    "text": "Missing character from exported characters list:  Ã Regular Konnect"
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "error",
+    "text": "Dock elements are not found in the DOM."
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "error",
+    "text": "[ERROR] 15:37.91 AuthClass - No current user"
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "warning",
+    "text": "Missing character from exported characters list:  Ã Regular Konnect"
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "warning",
+    "text": "Missing character from exported characters list:  Ã Regular Konnect"
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "error",
+    "text": "Dock elements are not found in the DOM."
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "error",
+    "text": "[ERROR] 15:42.32 AuthClass - No current user"
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "warning",
+    "text": "Missing character from exported characters list:  Ã Regular Konnect"
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "warning",
+    "text": "Missing character from exported characters list:  Ã Regular Konnect"
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "error",
+    "text": "Dock elements are not found in the DOM."
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "error",
+    "text": "[ERROR] 15:46.839 AuthClass - No current user"
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "warning",
+    "text": "Missing character from exported characters list:  Ã Regular Konnect"
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "warning",
+    "text": "Missing character from exported characters list:  Ã Regular Konnect"
+  },
+  {
+    "target": "live",
+    "viewport": "desktop-1280x720",
+    "type": "error",
+    "text": "Dock elements are not found in the DOM."
+  }
+]

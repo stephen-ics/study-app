@@ -1,0 +1,273 @@
+{
+  "method": "POST",
+  "path": "/gabo-receiver-service/public/v3/events",
+  "queryParamNames": [],
+  "statuses": [
+    200
+  ],
+  "relatedRoutes": [
+    "unknown",
+    "https://www.wonderspace.app/p"
+  ],
+  "requestBody": {
+    "kind": "json",
+    "shape": {
+      "type": "object",
+      "properties": {
+        "suppress_persist": {
+          "type": "boolean",
+          "example": false
+        },
+        "events": {
+          "type": "array",
+          "lengthObserved": 1,
+          "items": {
+            "type": "object",
+            "properties": {
+              "sequence_id": {
+                "type": "string",
+                "example": "LTg5MzY2NzQ5Mg=="
+              },
+              "sequence_number": {
+                "type": "number",
+                "example": 1
+              },
+              "event_name": {
+                "type": "string",
+                "example": "EventSenderStats2NonAuth"
+              },
+              "fragments": {
+                "type": "object",
+                "properties": {
+                  "context_sdk": {
+                    "type": "object",
+                    "properties": {
+                      "version_name": {
+                        "type": "string",
+                        "example": "5.0.2-IMS"
+                      },
+                      "type": {
+                        "type": "string",
+                        "example": "javascript"
+                      }
+                    }
+                  },
+                  "context_time": {
+                    "type": "object",
+                    "properties": {
+                      "timestamp": {
+                        "type": "number",
+                        "example": 1780789425763
+                      }
+                    }
+                  },
+                  "context_client_id": {
+                    "type": "object",
+                    "properties": {
+                      "value": {
+                        "type": "string",
+                        "example": "q5rQ2WpiSAWn1R6IaN8flw=="
+                      }
+                    }
+                  },
+                  "context_application": {
+                    "type": "object",
+                    "properties": {}
+                  },
+                  "context_user_agent": {
+                    "type": "object",
+                    "properties": {
+                      "value": {
+                        "type": "string",
+                        "example": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+                      }
+                    }
+                  },
+                  "context_correlation_id": {
+                    "type": "object",
+                    "properties": {
+                      "value": {
+                        "type": "string",
+                        "example": "id_26539"
+                      }
+                    }
+                  },
+                  "message": {
+                    "type": "object",
+                    "properties": {
+                      "sequence_ids": {
+                        "type": "array",
+                        "lengthObserved": 1,
+                        "items": {
+                          "type": "string",
+                          "example": "LTg5MzY2NzQ5Mg=="
+                        }
+                      },
+                      "event_names": {
+                        "type": "array",
+                        "lengthObserved": 1,
+                        "items": {
+                          "type": "string",
+                          "example": "EmbedPlayerActionNonAuth"
+                        }
+                      },
+                      "loss_stats_num_entries_per_sequence_id": {
+                        "type": "array",
+                        "lengthObserved": 1,
+                        "items": {
+                          "type": "number",
+                          "example": 1
+                        }
+                      },
+                      "loss_stats_event_name_index": {
+                        "type": "array",
+                        "lengthObserved": 1,
+                        "items": {
+                          "type": "number",
+                          "example": 0
+                        }
+                      },
+                      "loss_stats_storage_sizes": {
+                        "type": "array",
+                        "lengthObserved": 1,
+                        "items": {
+                          "type": "number",
+                          "example": 1
+                        }
+                      },
+                      "loss_stats_sequence_number_mins": {
+                        "type": "array",
+                        "lengthObserved": 1,
+                        "items": {
+                          "type": "number",
+                          "example": 1
+                        }
+                      },
+                      "loss_stats_sequence_number_nexts": {
+                        "type": "array",
+                        "lengthObserved": 1,
+                        "items": {
+                          "type": "number",
+                          "example": 2
+                        }
+                      },
+                      "drop_list_num_entries_per_sequence_id": {
+                        "type": "array",
+                        "lengthObserved": 1,
+                        "items": {
+                          "type": "number",
+                          "example": 0
+                        }
+                      },
+                      "drop_list_event_name_index": {
+                        "type": "array",
+                        "lengthObserved": 0,
+                        "items": {
+                          "type": "unknown"
+                        }
+                      },
+                      "drop_list_counts_unreported": {
+                        "type": "array",
+                        "lengthObserved": 0,
+                        "items": {
+                          "type": "unknown"
+                        }
+                      },
+                      "drop_list_counts_total": {
+                        "type": "array",
+                        "lengthObserved": 0,
+                        "items": {
+                          "type": "unknown"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "sample": {
+      "suppress_persist": false,
+      "events": [
+        {
+          "sequence_id": "LTg5MzY2NzQ5Mg==",
+          "sequence_number": 1,
+          "event_name": "EventSenderStats2NonAuth",
+          "fragments": {
+            "context_sdk": {
+              "version_name": "5.0.2-IMS",
+              "type": "javascript"
+            },
+            "context_time": {
+              "timestamp": 1780789425763
+            },
+            "context_client_id": {
+              "value": "q5rQ2WpiSAWn1R6IaN8flw=="
+            },
+            "context_application": {},
+            "context_user_agent": {
+              "value": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+            },
+            "context_correlation_id": {
+              "value": "id_26539"
+            },
+            "message": {
+              "sequence_ids": [
+                "LTg5MzY2NzQ5Mg=="
+              ],
+              "event_names": [
+                "EmbedPlayerActionNonAuth"
+              ],
+              "loss_stats_num_entries_per_sequence_id": [
+                1
+              ],
+              "loss_stats_event_name_index": [
+                0
+              ],
+              "loss_stats_storage_sizes": [
+                1
+              ],
+              "loss_stats_sequence_number_mins": [
+                1
+              ],
+              "loss_stats_sequence_number_nexts": [
+                2
+              ],
+              "drop_list_num_entries_per_sequence_id": [
+                0
+              ],
+              "drop_list_event_name_index": [],
+              "drop_list_counts_unreported": [],
+              "drop_list_counts_total": []
+            }
+          }
+        }
+      ]
+    }
+  },
+  "responseBody": {
+    "kind": "json",
+    "sample": {
+      "errors": []
+    }
+  },
+  "responseSchema": {
+    "type": "object",
+    "properties": {
+      "errors": {
+        "type": "array",
+        "lengthObserved": 0,
+        "items": {
+          "type": "unknown"
+        }
+      }
+    }
+  },
+  "authRequirement": "unknown; captured in browser context without storing token",
+  "pagination": "observed hint",
+  "sortingFiltering": "observed hint",
+  "uploadDownload": "not observed"
+}

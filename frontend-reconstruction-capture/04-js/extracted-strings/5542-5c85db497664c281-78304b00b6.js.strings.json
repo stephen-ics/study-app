@@ -1,0 +1,238 @@
+[
+  {
+    "category": "user-facing-message",
+    "value": "error"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "spe.error_2"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Accessibility label for error message"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Error_wrapper__7m1Fk"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Error_content__vEyFX"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Error_title__KvfPv"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Error_description__h_wjs"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Error_links__WY7mc"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Error_primary__FcvbE"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Error_icon__GFHis"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Error_secondary__8grla"
+  },
+  {
+    "category": "url",
+    "value": "https://www.spotify.com/legal/privacy-policy/"
+  },
+  {
+    "category": "url",
+    "value": "https://www.spotify.com/legal"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Error: Entity Unavailable"
+  },
+  {
+    "category": "role-permission",
+    "value": "})},title:b,href:(null==k?void 0:k.embeddedEntity)||o.G,role:"
+  },
+  {
+    "category": "graphql",
+    "value": "mutation"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "GenericError"
+  },
+  {
+    "category": "graphql",
+    "value": "query"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "GraphQL query failed"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Error adding "
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Error removing "
+  },
+  {
+    "category": "user-facing-message",
+    "value": "SET_NATIVE_FULLSCREEN_ERROR"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "),t=!0,n=l.uri),(o||i)&&n===l.uri||(t=!1,n=l.uri)}},a=e=>{var t=e.data;if(window.parent){let e={code:M.B6.PlaybackError,message:"
+  },
+  {
+    "category": "user-facing-message",
+    "value": ").concat(t.message),recoverable:t.type===G.Yq.TRANSIENT};window.parent.postMessage({type:M.Ri.ERROR,payload:e},"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Import failed after retry."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Failed to set default volume:"
+  },
+  {
+    "category": "url",
+    "value": "https://api-partner.spotify.com/pathfinder/v1"
+  },
+  {
+    "category": "graphql",
+    "value": "/query"
+  },
+  {
+    "category": "graphql",
+    "value": "/query/"
+  },
+  {
+    "category": "graphql",
+    "value": "PersistedQueryNotFound"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/strings.json"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/embed/api/token"
+  },
+  {
+    "category": "graphql",
+    "value": "No GraphQL operation definition found in document!"
+  },
+  {
+    "category": "graphql",
+    "value": "Too many GraphQL operation definitions found in document! Expected exactly one."
+  },
+  {
+    "category": "graphql",
+    "value": "Nameless GraphQL operations are not supported!"
+  },
+  {
+    "category": "graphql",
+    "value": "GraphQL subscriptions are not supported!"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "EventSender: upload failed"
+  },
+  {
+    "category": "feature-flag",
+    "value": ");if(t){let e=parseInt(t,10);if(e>0)return e}return null};var p=n(48739),m=n(28847),_=n(36878),v=n(76571),y=n(21771);let h=()=>({featureIdentifier:"
+  },
+  {
+    "category": "feature-flag",
+    "value": ",featureVersion:"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "AbortError"
+  },
+  {
+    "category": "graphql",
+    "value": ",this.queryParameters=void 0,this._method="
+  },
+  {
+    "category": "user-facing-message",
+    "value": "playback_error"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "video_playback_error"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "invalid"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "playback_reporting_error"
+  },
+  {
+    "category": "url",
+    "value": "https://open.spotify.com"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/url-dispenser/v1"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/generate-url"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/v1/generate-url"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Failed to get short link for uri "
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Unknown error"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Failed to copy to clipboard using Clipboard API. "
+  },
+  {
+    "category": "user-facing-message",
+    "value": ".concat(t.pathname),t.toString()}catch(e){throw Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "HttpResponseError"
+  },
+  {
+    "category": "user-facing-message",
+    "value": ",e.PaymentRequired="
+  },
+  {
+    "category": "user-facing-message",
+    "value": ";n.d(t,{B6:()=>i,Ri:()=>a,Rp:()=>r});var i=function(e){return e.InvalidURI="
+  },
+  {
+    "category": "user-facing-message",
+    "value": ",e.PlaybackError="
+  },
+  {
+    "category": "user-facing-message",
+    "value": ",e.ERROR="
+  },
+  {
+    "category": "user-facing-message",
+    "value": ",e.FULLSCREEN_ERROR="
+  }
+]

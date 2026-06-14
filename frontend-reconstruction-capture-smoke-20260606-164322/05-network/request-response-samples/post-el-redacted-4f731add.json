@@ -1,0 +1,63 @@
+{
+  "method": "POST",
+  "path": "/el/[REDACTED]",
+  "queryParamNames": [],
+  "statuses": [],
+  "relatedRoutes": [
+    "https://www.wonderspace.app/p"
+  ],
+  "requestBody": {
+    "kind": "json",
+    "shape": {
+      "type": "array",
+      "lengthObserved": 30,
+      "items": {
+        "type": "null",
+        "nullable": true
+      }
+    },
+    "sample": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      1780786870503,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      0,
+      [
+        null,
+        [
+          "ID=aeb5f0e5e2addd51:T=[REDACTED]:RT=[REDACTED]:S=alni_1"
+        ]
+      ]
+    ]
+  },
+  "responseBody": null,
+  "responseSchema": null,
+  "authRequirement": "unknown; captured in browser context without storing token",
+  "pagination": "not observed",
+  "sortingFiltering": "observed hint",
+  "uploadDownload": "not observed"
+}

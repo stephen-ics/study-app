@@ -1,0 +1,13 @@
+{
+  "type": "object",
+  "properties": {
+    "success": {
+      "type": "boolean",
+      "example": true
+    },
+    "data": {
+      "type": "string",
+      "example": "https://ws-workspace-storage-094019.s3.ap-southeast-1.amazonaws.com/defaults/defaultProfile.jpg$1[REDACTED]$1[REDACTED]$1[REDACTED]$1[REDACTED]$1[REDACTED]$1[REDACTED]$1[REDACTED]$1[REDACTED]$1[REDACTED]$1[REDACTED]"
+    }
+  }
+}

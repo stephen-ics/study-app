@@ -1,0 +1,1 @@
+.rain{position:fixed;top:-1vh;font-size:2rem;transform:translateY(0);animation:fall .5s linear infinite}@keyframes fall{0%{transform:translateY(0)}75%{transform:translateY(90vh)}to{transform:translateY(90vh)}}

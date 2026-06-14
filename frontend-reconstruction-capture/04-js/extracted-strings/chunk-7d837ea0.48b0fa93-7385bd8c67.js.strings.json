@@ -1,0 +1,18 @@
+[
+  {
+    "category": "url",
+    "value": "http://www.w3.org/2000/svg"
+  },
+  {
+    "category": "graphql",
+    "value": "])()||this.$nextTick(()=>{let e=this.$el.querySelector("
+  },
+  {
+    "category": "graphql",
+    "value": "),t=this.$el.querySelectorAll("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ");if(!e||0===t.length)return void console.error("
+  }
+]

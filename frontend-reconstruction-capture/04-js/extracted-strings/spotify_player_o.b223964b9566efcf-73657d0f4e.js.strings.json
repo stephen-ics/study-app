@@ -1,0 +1,18 @@
+[
+  {
+    "category": "url",
+    "value": "https://spclient.wg.spotify.com"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/soundfinder/v1/unauth/episode/"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/license"
+  },
+  {
+    "category": "user-facing-message",
+    "value": ",noAuth:!e},i);return(0,l.KT)(o)}let R=Error("
+  }
+]

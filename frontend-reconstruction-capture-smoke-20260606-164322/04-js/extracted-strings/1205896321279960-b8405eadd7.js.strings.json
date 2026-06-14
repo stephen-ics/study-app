@@ -1,0 +1,382 @@
+[
+  {
+    "category": "user-facing-message",
+    "value": "Facebook Pixel Error"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "))return t;if(t!==void 0)throw new TypeError("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ");return u(e)}function u(e){if(e===void 0)throw new ReferenceError("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ")return r;throw new TypeError("
+  },
+  {
+    "category": "feature-flag",
+    "value": "SignalsFBEventsFeatureCounter"
+  },
+  {
+    "category": "feature-flag",
+    "value": "_features"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "?String:Number)(e)}function d(e,t){if(!(e instanceof t))throw new TypeError("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ");return _(e)}function _(e){if(e===void 0)throw new ReferenceError("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ",{writable:!1}),e}function s(e,t){if(!(e instanceof t))throw new TypeError("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ");return d(e)}function d(e){if(e===void 0)throw new ReferenceError("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "){n&&(e=n);var r=0,o=function(){};return{s:o,n:function(){return r>=e.length?{done:!0}:{done:!1,value:e[r++]}},e:function(t){throw t},f:o}}throw new TypeError("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ":typeof e},b(e)}function v(e){return E(e)||L(e)||R(e)||S()}function S(){throw new TypeError("
+  },
+  {
+    "category": "graphql",
+    "value": ").concat(r):r:n+=o,t==!0&&_(e.paramSource,e.paramConfig.query)}}),n==="
+  },
+  {
+    "category": "graphql",
+    "value": "&&a.set(n.query,r)}),a.size===0)return null;var i=v(o).filter(function(e){return a.has(e.query)}).filter(function(e){return e.query===l||e.prefix!=="
+  },
+  {
+    "category": "graphql",
+    "value": "}).map(function(e){return{paramConfig:e,paramValue:a.get(e.query)||"
+  },
+  {
+    "category": "feature-flag",
+    "value": "signalsFBEventsFeatureGate"
+  },
+  {
+    "category": "user-facing-message",
+    "value": ");return F(X,a),a}catch(e){var i=e instanceof Error?e.message:String(e),l=new Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "+i);e instanceof Error&&e.stack!=null&&(l.stack=e.stack),U(l,"
+  },
+  {
+    "category": "user-facing-message",
+    "value": ",{writable:!1}),e}function c(e,t){if(!(e instanceof t))throw new TypeError("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ");return p(e)}function p(e){if(e===void 0)throw new ReferenceError("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "?String:Number)(e)}function v(e){return E(e)||L(e)||R(e)||S()}function S(){throw new TypeError("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "?JSON.parse(e):{}}catch(e){m(new Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "[EBP Error] Android"
+  },
+  {
+    "category": "user-facing-message",
+    "value": ")){var s=new Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ",r),i.send()}catch(e){var u=e instanceof Error?e.message:String(e),c=new Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "){var r=new Promise(function(r,o){var i=new e.XMLHttpRequest;i.onloadend=function(){if(i.readyState===i.DONE&&i.status>=200&&i.status<300)a.push({paramConfig:t,paramValue:i.responseText,paramSource:null}),r(i.responseText);else{var e=new Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "[EBP Error] iOS Fetch error"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "){var r=e.webkit.messageHandlers.browserProperties.postMessage(n);r.then(function(e){return o.push({paramConfig:t,paramValue:e,paramSource:null}),e}).catch(function(e){var t=e instanceof Error?e.message:String(e),n=new Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "),r.listen(function(e){return{ler:E}})}catch(e){var k=e instanceof Error?e.message:String(e),I=new Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "+k);e instanceof Error&&e.stack!=null&&(I.stack=e.stack),d(I,"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "}});return}var a=o.getValue().then(function(e){if(e==null)return null;m=String(e);var t=r.asyncParamFetchers.get(d);return t!=null&&t.result==null&&(t.result=m,r.asyncParamFetchers.set(d,t)),m}).catch(function(e){var t=e instanceof Error?e.message:String(e);s(new Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ")}var a,i=!0,l=!1;return{s:function(){n=n.call(e)},n:function(){var e=n.next();return i=e.done,e},e:function(t){l=!0,a=t},f:function(){try{i||n.return==null||n.return()}finally{if(l)throw a}}}}function l(e,t){if(!(e instanceof t))throw new TypeError("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "?String:Number)(e)}function f(e){return C(e)||y(e)||h(e)||g()}function g(){throw new TypeError("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "))try{if(o+=i.length,o>f)return n;for(var s=re(i,e.handleInvalidJson),u=100,c=0;c<s.length&&c<u;c++){var d=s[c];ne(s,ee(d,D)),ne(s,ee(d,x)),ne(s,ee(d,$));var m=le(d);m!=null&&n.addProduct(m)}}catch(e){n.addError("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "[Microdata] extractNestedPriceValue failed: "
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Unknown error during Schema.org extraction"
+  },
+  {
+    "category": "graphql",
+    "value": ")for(var _=m.querySelectorAll("
+  },
+  {
+    "category": "graphql",
+    "value": "){var a=new s;a.name=r,e.brandStruct=a}T.includes(o.toLowerCase())&&z(t,n,r)}function H(e){for(var t=X(e),n=e.querySelectorAll("
+  },
+  {
+    "category": "graphql",
+    "value": "&&(e.worstRating=n)}function j(e){for(var t=new l,n=e.querySelectorAll("
+  },
+  {
+    "category": "graphql",
+    "value": "||z(t,a.toLowerCase(),i)}return t}function K(e){for(var t=e.querySelectorAll("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "INVALID_JSON_LD"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "addError"
+  },
+  {
+    "category": "url",
+    "value": "https://schema.org/product"
+  },
+  {
+    "category": "url",
+    "value": "http://schema.org/product"
+  },
+  {
+    "category": "url",
+    "value": "https://schema.org/offer"
+  },
+  {
+    "category": "url",
+    "value": "http://schema.org/offer"
+  },
+  {
+    "category": "url",
+    "value": "https://schema.org/aggregateoffer"
+  },
+  {
+    "category": "url",
+    "value": "http://schema.org/aggregateoffer"
+  },
+  {
+    "category": "url",
+    "value": "https://schema.org/aggregaterating"
+  },
+  {
+    "category": "url",
+    "value": "http://schema.org/aggregaterating"
+  },
+  {
+    "category": "url",
+    "value": "https://schema.org/brand"
+  },
+  {
+    "category": "url",
+    "value": "http://schema.org/brand"
+  },
+  {
+    "category": "graphql",
+    "value": ":n.toLowerCase()}function oe(e){return l(e)}function ae(e){for(var t=e.querySelectorAll("
+  },
+  {
+    "category": "graphql",
+    "value": ");)a=a.parentElement;a===e&&n.push(o)}}return n}function ie(e){for(var t=e.querySelectorAll("
+  },
+  {
+    "category": "feature-flag",
+    "value": "SignalsFBEventsBlockFlags"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Failed to load rules from config"
+  },
+  {
+    "category": "user-facing-message",
+    "value": ",value:function(t,n){if(n===i.SPIDER_OR_BOT_WHITELIST_FAILED){var e="
+  },
+  {
+    "category": "user-facing-message",
+    "value": ",value:function(t){if(!this._isInitialized)return this._createErrorResult("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ",t);var e=this._getCacheKey(t);if(this._userAgentCache.has(e)){var n=this._userAgentCache.get(e);if(n)return d(d({},n),{},{cached:!0})}try{var o=this._performBotDetection(t);return this._cacheResult(e,o),o}catch(e){return r(new Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ")),this._createErrorResult(e.message,t)}}},{key:"
+  },
+  {
+    "category": "user-facing-message",
+    "value": ",value:function(t){var e=this.detectBot(t);return e.ruleType===i.SPIDER_OR_BOT||e.ruleType===i.SPIDER_OR_BOT_WHITELIST_FAILED&&e.isMetabot===!0}},{key:"
+  },
+  {
+    "category": "user-facing-message",
+    "value": ";a=c.shouldBlockUserAgent(p)}}catch(e){u(new Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "]):{}}catch(n){return u(new Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ".concat(n)),!0):!1}catch(e){return u(new Error("
+  },
+  {
+    "category": "graphql",
+    "value": "+n})},x=function(t){var e,n=t.querySelector("
+  },
+  {
+    "category": "graphql",
+    "value": ")!=null,r=t.querySelector("
+  },
+  {
+    "category": "graphql",
+    "value": ")!=null;if(!n&&!r)return I(t);for(var o=t.cloneNode(!0),a=o.querySelectorAll("
+  },
+  {
+    "category": "graphql",
+    "value": ")}for(var u=o.querySelectorAll("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ")},z=function(n){try{return t.querySelectorAll(n)}catch(r){var e=G(n);if(e===n)throw r;return t.querySelectorAll(e)}},j=function(t,n,o,a,i){var e;try{e=z(t)}catch(e){var l=e instanceof Error?e.message:String(e);return B(i,"
+  },
+  {
+    "category": "user-facing-message",
+    "value": ")if(v(h))try{var S=V(b,a);S!=null&&(b=S)}catch(e){var R=e instanceof Error?e.message:String(e);B(i,"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "||v.has($))){u.add(b[T]);break}}}}var P=void 0;try{P=z(g)}catch(e){var M=e instanceof Error?e.message:String(e);B(s,"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "invalid_group_config"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "invalid_rule"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "?JSON.parse(e):{}}catch(e){d(new Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "[EBPaaP Error] Android, status="
+  },
+  {
+    "category": "user-facing-message",
+    "value": "[EBPaaP Error] XMLHttpRequest.prototype.open is overridden"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "[EBPaaP Error] XMLHttpRequest.prototype.open call failed, "
+  },
+  {
+    "category": "user-facing-message",
+    "value": "[EBPaaP Error] iOS Fetch error: "
+  },
+  {
+    "category": "user-facing-message",
+    "value": "in console,!1)})())return;function i(e,t){if(!(e instanceof t))throw new TypeError("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "?String:Number)(e)}function d(e,t){p(e,t),t.add(e)}function m(e,t,n){p(e,t),t.set(e,n)}function p(e,t){if(t.has(e))throw new TypeError("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "?e===t:e.has(t))return arguments.length<3?t:n;throw new TypeError("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ",s=0;s<r.length;s++)l+=String.fromCharCode(r[s]);return btoa(l)}function l(e){for(var t={},n=0;n<e.length;n++)t[e[n]]=!0;return t}function s(e){for(var t=[],n=0;n<e.length;n++)try{t.push(new RegExp(e[n]))}catch(t){r(new Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "SignalsFBEventsMicrodataErrors"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "[Coverage] Failed to extract "
+  },
+  {
+    "category": "user-facing-message",
+    "value": ")){if(i+=s.length,i>n){o.push(p.JSON_LD_LENGTH_LIMIT);break}try{for(var u=t(s,!0),c=0;c<u.length;c++)g(v,this,R).call(this,u[c],e,o)}catch(e){o.push(p.JSON_LD_PARSE_FAILED)}}}return{fields:e,errors:o}}},{key:"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "[Coverage] Failed to parse JSON-LD"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Unknown error during parsing"
+  },
+  {
+    "category": "user-facing-message",
+    "value": ":typeof e},c(e)}function d(e,t){if(!(e instanceof t))throw new TypeError("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "?String:Number)(e)}function g(e,t,n){h(e,t),t.set(e,n)}function h(e,t){if(t.has(e))throw new TypeError("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid entry.v for ss key: "
+  },
+  {
+    "category": "user-facing-message",
+    "value": "INVALID_PARAM_FORMAT"
+  },
+  {
+    "category": "graphql",
+    "value": "query"
+  },
+  {
+    "category": "graphql",
+    "value": "searchaction.query-input"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "propertyvaluespecification.valuerequired"
+  },
+  {
+    "category": "role-permission",
+    "value": "path_role"
+  }
+]

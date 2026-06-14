@@ -1,0 +1,38 @@
+[
+  {
+    "category": "user-facing-message",
+    "value": "Invalid WeakMap key"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "about:invalid#zClosurez"
+  },
+  {
+    "category": "user-facing-message",
+    "value": ");var rb={},sb=null;var tb=void 0;function ub(a){a=Error(a);ab(a,"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "error"
+  },
+  {
+    "category": "url",
+    "value": "https://"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/pagead/gen_204?id=jca&jc="
+  },
+  {
+    "category": "user-facing-message",
+    "value": "jserror"
+  },
+  {
+    "category": "url",
+    "value": "https://pagead2.googlesyndication.com/pagead/gen_204"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "&&(b=c.element,c=c.data,I(N(c,2))!=null||U(c,2,b.href))}};var Tf=Ve(555,function(a){return Sf(a)});be=70;var Uf=de(70,document.currentScript);if(Uf==null)throw Error("
+  }
+]

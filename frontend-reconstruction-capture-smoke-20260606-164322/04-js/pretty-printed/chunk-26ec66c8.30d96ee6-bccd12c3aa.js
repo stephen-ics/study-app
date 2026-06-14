@@ -1,0 +1,83 @@
+(window["webpackJsonp"]=window["webpackJsonp"]||[]).push([["chunk-26ec66c8"],
+{
+"7bc5":function(t,
+n,
+e){
+}
+,
+cdfa:function(t,
+n,
+e){
+"use strict";
+e.r(n);
+var i=function(){
+var t=this,
+n=t._self._c;
+return n("p",
+[n("b",
+[n("b-icon",
+{
+staticClass:"bIcon",
+attrs:{
+icon:t.icon}
+}
+),
+t._v(" "+t._s(t.text)+" "),
+t.hasLink?n("a",
+{
+staticStyle:{
+color:"#007bff"}
+,
+attrs:{
+href:t.linkAddr,
+target:"_blank"}
+}
+,
+[t._v(t._s(t.linkDisplay))]):t._e()],
+1)])}
+,
+l=[],
+a={
+name:"BlogBullet",
+props:{
+icon:{
+type:String,
+default:"lightning-fill"}
+,
+text:{
+type:String,
+default:"Default Bullet text"}
+,
+hasLink:{
+type:Boolean,
+default:!1}
+,
+linkDisplay:{
+type:String,
+default:"Link"}
+,
+linkAddr:{
+type:String,
+default:"https://www.wonderspace.app"}
+}
+}
+,
+c=a,
+s=(e("d167"),
+e("2877")),
+o=Object(s["a"])(c,
+i,
+l,
+!1,
+null,
+"328b3b82",
+null);
+n["default"]=o.exports}
+,
+d167:function(t,
+n,
+e){
+"use strict";
+e("7bc5")}
+}
+]);

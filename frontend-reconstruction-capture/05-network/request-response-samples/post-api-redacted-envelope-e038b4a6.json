@@ -1,0 +1,33 @@
+{
+  "method": "POST",
+  "path": "/api/[REDACTED]/envelope/",
+  "queryParamNames": [
+    "sentry_version",
+    "sentry_key",
+    "sentry_client"
+  ],
+  "statuses": [
+    200
+  ],
+  "relatedRoutes": [
+    "unknown",
+    "https://www.wonderspace.app/p"
+  ],
+  "requestBody": {
+    "kind": "non-json",
+    "length": 498,
+    "sample": "[REDACTED]"
+  },
+  "responseBody": {
+    "kind": "json",
+    "sample": {}
+  },
+  "responseSchema": {
+    "type": "object",
+    "properties": {}
+  },
+  "authRequirement": "unknown; captured in browser context without storing token",
+  "pagination": "observed hint",
+  "sortingFiltering": "observed hint",
+  "uploadDownload": "not observed"
+}

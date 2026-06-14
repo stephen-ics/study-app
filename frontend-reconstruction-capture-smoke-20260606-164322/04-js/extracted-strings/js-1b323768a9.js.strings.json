@@ -1,0 +1,642 @@
+[
+  {
+    "category": "url",
+    "value": "http://."
+  },
+  {
+    "category": "storage",
+    "value": "templateStorage"
+  },
+  {
+    "category": "feature-flag",
+    "value": "internal.isFeatureEnabled"
+  },
+  {
+    "category": "graphql",
+    "value": "queryPermission"
+  },
+  {
+    "category": "feature-flag",
+    "value": "__module_features"
+  },
+  {
+    "category": "feature-flag",
+    "value": "gtag_event_feature_usage"
+  },
+  {
+    "category": "feature-flag",
+    "value": "__module_featureFlags"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "//"
+  },
+  {
+    "category": "url",
+    "value": "https://adservice.google.com/pagead/regclk"
+  },
+  {
+    "category": "url",
+    "value": "https://cct.google/taggy/agent.js"
+  },
+  {
+    "category": "role-permission",
+    "value": "permissions"
+  },
+  {
+    "category": "storage",
+    "value": "access_template_storage"
+  },
+  {
+    "category": "user-facing-message",
+    "value": ")pa=Object.setPrototypeOf;else{var qa;a:{var ra={a:!0},sa={};try{sa.__proto__=ra;qa=sa.a;break a}catch(a){}qa=!1}pa=qa?function(a,b){a.__proto__=b;if(a.__proto__!==b)throw new TypeError(a+"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "};function oc(a){var b=a,c=mc(),d=c?c.createScriptURL(b):b;return new nc(d)}function pc(a){if(a instanceof nc)return a.H;throw Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ");else b=Ac.test(a)?a:void 0;return b};function Dc(a,b){var c=Bc(b);c!==void 0&&(a.action=c)};function Ec(a,b){throw Error(b===void 0?"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "};var Hc=function(){this.H=Gc[0].toLowerCase()};Hc.prototype.toString=function(){return this.H};function Ic(a,b){var c=[new Hc];if(c.length===0)throw Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ");var d=c.map(function(f){var g;if(f instanceof Hc)g=f.H;else throw Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ");return g}),e=b.toLowerCase();if(d.every(function(f){return e.indexOf(f)!==0}))throw Error('Attribute "
+  },
+  {
+    "category": "user-facing-message",
+    "value": ",h);b&&(f.onload=b);c&&(f.onerror=c);if(e)e.appendChild(f);else{var r=A.getElementsByTagName("
+  },
+  {
+    "category": "url",
+    "value": "https://"
+  },
+  {
+    "category": "url",
+    "value": "http://"
+  },
+  {
+    "category": "user-facing-message",
+    "value": ");var h;if(d instanceof Fc)h=d.H;else throw Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "RangeError: Length property must be a valid integer."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "TypeError: Reduce on List with no elements."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "TypeError: ReduceRight on List with no elements."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Error: Non-List argument given to Apply instruction."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "TypeError: Can't read property "
+  },
+  {
+    "category": "user-facing-message",
+    "value": "){if(g&&f.length()){var h=B(f.get(0));try{return d.toString(h)}catch(u){}}return d.toString()}throw eb(Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "TypeError: "
+  },
+  {
+    "category": "user-facing-message",
+    "value": "TypeError: Object has no '"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid key name given for assignment."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "TypeError: Non-List argument given to ForLet instruction."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Error: non-List value given for Fn argument names."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "TypeError: Cannot read properties of "
+  },
+  {
+    "category": "user-facing-message",
+    "value": "TypeError: Can't set property "
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Error: Malformed switch instruction."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "PermissionError"
+  },
+  {
+    "category": "role-permission",
+    "value": "A policy function denied the permission request"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "+h):h instanceof Error?g+("
+  },
+  {
+    "category": "role-permission",
+    "value": "The requested additional permission "
+  },
+  {
+    "category": "role-permission",
+    "value": "The requested permission "
+  },
+  {
+    "category": "role-permission",
+    "value": "No function found for permission: "
+  },
+  {
+    "category": "storage",
+    "value": "braid_storage_source"
+  },
+  {
+    "category": "storage",
+    "value": "gclid_storage_source"
+  },
+  {
+    "category": "feature-flag",
+    "value": "allow_display_features"
+  },
+  {
+    "category": "feature-flag",
+    "value": "cookie_flags"
+  },
+  {
+    "category": "storage",
+    "value": "gcldc_storage_source"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "flight_error_code"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "flight_error_message"
+  },
+  {
+    "category": "feature-flag",
+    "value": "ga4_request_flags"
+  },
+  {
+    "category": "graphql",
+    "value": "AUTO_REDACT_QUERY_PARAM"
+  },
+  {
+    "category": "graphql",
+    "value": "AUTO_REDACT_QUERY_PARAM_SGTM"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "INVALID_GA4_SESSION_COUNT"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "INVALID_GA4_JOIN_TIMER"
+  },
+  {
+    "category": "user-facing-message",
+    "value": ")},Bg=function(a,b,c,d,e,f,g,h){this.baseUrl=b;this.endpoint=c;this.destinationId=f;this.eventId=g;this.priorityId=h;this.Aa=a.Aa;this.se=a.se;this.Nj=a.Nj;this.O=d;this.K=Ag(a.Aa);this.H=Ag(a.Nj);this.T=this.H.length;if(e&&this.T>16384)throw Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid key wildcard"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Internal Error in "
+  },
+  {
+    "category": "user-facing-message",
+    "value": ",h=e[3],l=b[d];if(l==null){if(g)throw Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ");if(n!==h)throw Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "):d.push(typeof g)}return Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid boolean expression string was given."
+  },
+  {
+    "category": "user-facing-message",
+    "value": ");if(this.H.hasOwnProperty(a))throw Error("
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/g"
+  },
+  {
+    "category": "url",
+    "value": "https://www.googleadservices.com"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/as"
+  },
+  {
+    "category": "url",
+    "value": "https://pagead2.googlesyndication.com"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/gs"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/as/d/ccm/conversion"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/g/d/ccm/conversion"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/gs/ccm/conversion"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/d/ccm/form-data"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/ccm/conversion"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/as/d"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/g/d"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/pagead/conversion"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/pagead/uconversion"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/pagead/1p-conversion"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/as/d/pagead/conversion"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/gs/pagead/conversion"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/g/d/pagead/1p-conversion"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/ccm/collect"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/ccm/s/collect"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/pagead/set_partitioned_cookie"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/pagead/viewthroughconversion"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/rmkt/collect"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/pagead/form-data"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/d"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/ccm/form-data"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/travel/flights/click/conversion"
+  },
+  {
+    "category": "url",
+    "value": "https://ad.doubleclick.net/activity;"
+  },
+  {
+    "category": "url",
+    "value": "https://ade.googlesyndication.com"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/ddm/activity"
+  },
+  {
+    "category": "url",
+    "value": "https://www.google.com/ccm/geo"
+  },
+  {
+    "category": "url",
+    "value": "https://www.google.com/"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/measurement/conversion"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "consentsRequired had an unknown type"
+  },
+  {
+    "category": "url",
+    "value": "https://www.googletagmanager.com/"
+  },
+  {
+    "category": "user-facing-message",
+    "value": ":var z=a[1];if(!c[z])throw Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ":var C={},D=(C[If.Ub]=a[1],C.arg0=so(a[2],b,c,d,e),C.arg1=so(a[3],b,c,d,e),C.ignore_case=so(a[5],b,c,d,e),C),H=qo(D),F=!!a[4];return F||H!==2?F!==(H===1):null;default:throw Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "TAG_CALLBACK_ERROR"
+  },
+  {
+    "category": "feature-flag",
+    "value": ");return a};function xq(a,b,c,d){var e,f=Number(a.jd!=null?a.jd:void 0);f!==0&&(e=new Date((b||Qb())+1E3*(f||7776E3)));return{path:a.path,domain:a.domain,flags:a.flags,encode:!!c,expires:e,Hc:d}};var yq=new Map([[5,"
+  },
+  {
+    "category": "graphql",
+    "value": ";b.query=Uq(e)||{};var f=ej(c,"
+  },
+  {
+    "category": "graphql",
+    "value": ";var h=g.query||"
+  },
+  {
+    "category": "user-facing-message",
+    "value": ",33),11;var c=or(!1);if(c.error!==0)return vb("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ",34),c.error;if(!c.value)return vb("
+  },
+  {
+    "category": "graphql",
+    "value": "query"
+  },
+  {
+    "category": "url",
+    "value": "https://pagead2.googlesyndication.com/pagead/gen_204?id=tcfe"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "error"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "errors"
+  },
+  {
+    "category": "feature-flag",
+    "value": "ALLOW_DISPLAY_FEATURES"
+  },
+  {
+    "category": "role-permission",
+    "value": "FORM_SUBMIT_PERMISSION_DENIED"
+  },
+  {
+    "category": "feature-flag",
+    "value": "GTAG_EVENT_FEATURE_CHANNEL"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "),hasUpdToHash:!1,hasUpd:!1,hadError:!0,metadataParam:b?e.join("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ")return qv.error_code+"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "error_code"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Fetch failed with status code "
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/g/d/ccm/collect?"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "[failed to build] "
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Error: No function name given for function call."
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/gtm.js"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/gtag/js"
+  },
+  {
+    "category": "user-facing-message",
+    "value": ",pingData:{internalErrorState:1,gppString:"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "GPP_ERROR_STRING_UNAVAILABLE"
+  },
+  {
+    "category": "url",
+    "value": "https://www.facebook.com/tr/"
+  },
+  {
+    "category": "user-facing-message",
+    "value": ";function RH(a){return Xd(function(){if(!Bb(e.push))throw Error("
+  },
+  {
+    "category": "graphql",
+    "value": "};for(var c=b.querySelectorAll("
+  },
+  {
+    "category": "graphql",
+    "value": "querySelector"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "internal.enableAutoEventOnError"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Failed to register trigger: "
+  },
+  {
+    "category": "url",
+    "value": "https://www.youtube.com/iframe_api"
+  },
+  {
+    "category": "url",
+    "value": "https://www.google.com"
+  },
+  {
+    "category": "url",
+    "value": "https://www.youtube.com"
+  },
+  {
+    "category": "url",
+    "value": "https://m.youtube.com"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/_/service_1"
+  },
+  {
+    "category": "feature-flag",
+    "value": "}:void 0;if(e){var f=e.bo,g=new URL(e.path,w.location.origin);if(g.origin===w.location.origin&&Jx(f)===void 0){var h=Yj(Tj.da.Yh,{});h[f]||(h[f]=new Hx(g))}}}}};function nL(){var a;a=a===void 0?document:a;var b;return!((b=a.featurePolicy)==null||!b.allowedFeatures().includes("
+  },
+  {
+    "category": "graphql",
+    "value": ");var b=[],c;a:{try{c=!!A.querySelector('script[data-requiremodule^="
+  },
+  {
+    "category": "graphql",
+    "value": ");d=e?!!A.querySelector('script[src^="
+  },
+  {
+    "category": "graphql",
+    "value": ");f=g&&h?!!A.querySelector('script[src*="
+  },
+  {
+    "category": "graphql",
+    "value": "]')):!1;break a}catch(y){}f=!1}f&&b.push(SL.Qa.vn);var l;a:{try{l=!!A.querySelector('script[src*="
+  },
+  {
+    "category": "graphql",
+    "value": ");n=u&&v?Xb(q,u)||!!A.querySelector('[src^="
+  },
+  {
+    "category": "graphql",
+    "value": "]')):!1;break a}catch(y){}n=!1}n&&b.push(SL.Qa.Jn);var x;a:{try{x=!!A.querySelector('[class*="
+  },
+  {
+    "category": "graphql",
+    "value": ",p)}if(g!==void 0)break}if(g===void 0)try{var t=A.querySelectorAll(f);if(t&&t.length>0){g=[];for(var u=0;u<t.length&&u<(b==="
+  },
+  {
+    "category": "graphql",
+    "value": "getQueryParameters"
+  },
+  {
+    "category": "graphql",
+    "value": "getReferrerQueryParameters"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/g/collect"
+  },
+  {
+    "category": "url",
+    "value": "https://www.%/ads/ga-audiences?v=1&t=sr&slf_rd=1&_r=4&"
+  },
+  {
+    "category": "feature-flag",
+    "value": ")),flags:String(P(a.M,G.D.Qb,"
+  },
+  {
+    "category": "storage",
+    "value": "readAnalyticsStorage"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "),e=SC(a),f=0;f<d.length-1;f++){if(e[d[f]]===void 0)e[d[f]]={};else if(!Id(e[d[f]]))throw Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ");if(c.contains(a))throw Error("
+  },
+  {
+    "category": "storage",
+    "value": "localStorage"
+  },
+  {
+    "category": "storage",
+    "value": "]=!1,Z.__access_template_storage["
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid key filter."
+  },
+  {
+    "category": "graphql",
+    "value": "Prohibited from getting entire URL query when query keys are specified."
+  },
+  {
+    "category": "graphql",
+    "value": "Query key must be a string."
+  },
+  {
+    "category": "graphql",
+    "value": "Prohibited query key: "
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/debug/bootstrap?id="
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid boolean expression format. Expected \"args\":"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid boolean expression format. Expected \"type\" property tobe a positive integer which is less than 14."
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/wp-content\"],meta[name=\"generator\"][content^=\"WordPress \"],link[rel=\"dns-prefetch\"][href=\""
+  }
+]

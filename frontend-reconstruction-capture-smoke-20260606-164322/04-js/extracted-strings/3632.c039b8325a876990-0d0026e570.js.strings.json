@@ -1,0 +1,590 @@
+[
+  {
+    "category": "user-facing-message",
+    "value": "HARMONY_INVALID_DESCRIPTOR_ID"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "HARMONY_INVALID_MEDIA_TYPE"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "CP_REQUEST_FAILED_WITH_STATUS"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "CP_INVALID_STATE"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "TP_STATE_UPDATE_FAILED"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "TP_INVALID_STATE_REFERENCE"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "authentication_error"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "connection_error"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "error"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "max_list_errors_reached"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "player_initialization_failed"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "reporting_error"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "service_registration_error"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "HarmonyError"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "trackerror"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "PlayerQueueError"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "!==p.type||p.hidden||(null==(o=p.removed_1)?void 0:o.length)||p.hidden_in_queue||_.push(p)}return{items:l,tracks:_,hasQueuedTracks:d}}function J(e,t={}){if(!Array.isArray(e))throw TypeError("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "registration_error"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid devices list."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Seeking not allowed with invalid track."
+  },
+  {
+    "category": "storage",
+    "value": "==typeof e)return e;if(t)return eo();let i=localStorage.getItem(el);return i||(i=eo(),localStorage.setItem(el,i)),i}};class ed extends F.bk{constructor(e){var t;if(super(),this._platformVersion="
+  },
+  {
+    "category": "user-facing-message",
+    "value": ",this._metadata={},this._manifestPrependOffset=0,!e)throw TypeError("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ");if(!e.id)throw TypeError("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ");if(!e.name||!e.model||!e.type)throw TypeError("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "INVALID_IDENT_DATA"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "LOGGING_REQUEST_FAILED"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "};class ec extends Error{constructor(e,t,i){super(t),this.name="
+  },
+  {
+    "category": "user-facing-message",
+    "value": ",this._batchQueue=[],this._identData=Promise.all([e.sdkId,e.platform,e.clientVersion]).then(([e,t,i])=>({sdk_id:e||eh.EMPTY,platform:t||eh.EMPTY,client_2:i||eh.empty_5}))}_assertValidIdentData(e){if(!e.sdk_id)throw new ec(u.INVALID_IDENT_DATA,"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/v1/msg/batch"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Logger.logMetrics: Invalid meter format in `meters` array."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Logger.logMetrics: Invalid timer format in `timers` array."
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/v1/metric"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "jssdk_error"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "jssdk_harmony_error"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/v1/msg/jssdk_content_request"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid device id."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid logger instance"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "RESULT_INVALID_TRACK"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "fragment_fetch_error"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "PlaybackError"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "File Error"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "FileError"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid PSSH value."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "QuotaExceededError"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "MediaSourceManager: addSourceBuffer() failed. User agent can not handle any more SourceBuffer objects."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "InvalidStateError"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "NotSupportedError"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "MediaSourceManager: addSourceBuffer() failed. Given MIME type is not supported/compatible."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "MediaSourceManager: addSourceBuffer() failed."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Failed to remove sourcebuffer"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Failed to append buffer: exceeded quota."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Failed to append buffer"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "MediaSourceManager: sourceBuffer.abort() failed due to .abort() or .remove() operation."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "failed"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "FragmentError"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Request failed with status 0."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "AdManifestError"
+  },
+  {
+    "category": "storage",
+    "value": "!==document.createElement(t).canPlayType(e)}_parseManifest(e){if(!(null==e?void 0:e.manifest))throw new ty(w.I.STORAGE_TRACK_MANIFEST_EMPTY,"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Network error."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Media decoding error."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Media error."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Error message undefined"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Player Error"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "StorageError"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "NotAllowedError"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid playback state."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Failed to remove current media keys."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Failed to request new media key system access."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Cannot create PlayableContent: Invalid MediaFormat."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Preloading failed, creating new track"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid options: `stopPosition` cannot be less than or equal to `position`"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid track: logging info not specified"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Preloading error"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "MediaError detected: next immediate media error will be fatal."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "LoggingError"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Error"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Failed to log client event"
+  },
+  {
+    "category": "user-facing-message",
+    "value": ",a,e)):this._logSender.logJSSDKError(a).catch(e=>tF.warn("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ",a,e))}_logPlaybackError(e,t,i,r,s){let a=S.ERROR;s&&(a=S.WARNING),t.unrecoverable&&(a=S.FATAL);let{preloading:n,player_play_id:o}=i,l=i&&i.debug?i.debug:{},{isNetworkRelated:_=!1,segmentTimeStart:d,segmentTimeEnd:u,segmentByteStart:h,segmentByteEnd:c}=l,p=(0,tM.__rest)(l,["
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Failed to log playback error"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Storage Error"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "TrackingError"
+  },
+  {
+    "category": "user-facing-message",
+    "value": ",this.hadError=!1,this.internalPlayId="
+  },
+  {
+    "category": "feature-flag",
+    "value": ",this.featureIdentifier="
+  },
+  {
+    "category": "feature-flag",
+    "value": ",r.featureIdentifier=s.featureIdentifier||"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "LicenseError"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "License URL endpoint responded with invalid response"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "License URL endpoint request failed"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "jssdk_playback_error"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "The argument `reason` is required."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "AbortError"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Argument transport is required."
+  },
+  {
+    "category": "url",
+    "value": "https://spclient.wg.spotify.com/melody/unauth"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "TrackPlayerAPIClientError"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid state reference."
+  },
+  {
+    "category": "url",
+    "value": "http://@webgate/track-playback"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Skipping registration due to error"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Track-Playback Logging Error"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Assertion failed: New state reference is null"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid response"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "PlayerAPIClientError"
+  },
+  {
+    "category": "url",
+    "value": "https://@webapi/v1/"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Device deactivation checking failed."
+  },
+  {
+    "category": "feature-flag",
+    "value": "PlayOptions playOrigin.featureClasses must be an array of strings."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid Spotify URI"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid pages array."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid tracks array."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid nextTracks array."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid previousTracks array."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Descriptor is required for play commands"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid position."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid volume."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "http_error"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "system_error"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "player_error"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "unknown_error"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "PLAYER_INITIALIZATION_FAILED"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "ERROR"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "ERROR_SYNC"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "MAX_LIST_ERRORS_REACHED"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "REPORTING_ERROR"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Missing required `uri` option."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid `format` option."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "MediaSourceManager: addSourceBuffer() failed. MediaSource is not in the \"open\" readyState."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid playback speed: ${e}. Should be in range 0.5 - 3.5"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "${e.type} Logging Error:"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "User info request failed with status ${e.status}"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Fill operation ${this.timeStart}-${this.timeEnd} append failed."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Fill operation ${this.timeStart}-${this.timeEnd} failed."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Buffer request failed with status ${e.status}"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Ad manifest request failed with status code ${r.status}"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid ${e.format} Track: No fileId."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid ${e.format} Track: No url or fileId."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid ${e.format} Track: No url."
+  },
+  {
+    "category": "storage",
+    "value": "Storage Resolve responded with ${t.status}"
+  },
+  {
+    "category": "storage",
+    "value": "Storage Resolve returned no tracks for fileId ${e}"
+  },
+  {
+    "category": "storage",
+    "value": "@webgate/storage-resolve/${r}?version=10000000&product=9&platform=39&alt=json"
+  },
+  {
+    "category": "url",
+    "value": "https://seektables.scdn.co/seektable/${e}.json"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Track manifest request failed with status code ${t.status}"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Video manifest request failed with status ${e.status}"
+  },
+  {
+    "category": "url",
+    "value": "http://@webgate/track-playback/v1/media/${t}?${i.manifestFormats.map(e=>"
+  },
+  {
+    "category": "url",
+    "value": "https://i.scdn.co/image/${t}"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid track uri: ${n.uri}"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid uri string: ${a}"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid page url: ${e}"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid commandId. Expected a 32 character hex string but got: ${e}"
+  },
+  {
+    "category": "url",
+    "value": "http://@webgate/track-playback/v1/devices/${a.device_id}/context/${encodeURIComponent(s)}/player_11"
+  }
+]

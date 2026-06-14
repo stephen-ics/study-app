@@ -1,0 +1,94 @@
+[
+  {
+    "category": "route-or-api-path",
+    "value": "/embed/:path*"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/embed-podcast/:path*"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/embed-legacy/:path*"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/oembed"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/api/oembed"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/iframe-api/:version*"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/api/iframe-api/:version*"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/user/:userid/:type/:id*"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/:type/:id*"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/show/[id]/video"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/track/[id]"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/_app"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "/_error"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/album/[id]"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/artist/[id]"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/episode/[id]"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/episode/[id]/video"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/playlist/[id]"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/prerelease/[id]"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/show/[id]"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/:path*"
+  },
+  {
+    "category": "graphql",
+    "value": "query"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/:type/:id"
+  }
+]

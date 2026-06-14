@@ -1,0 +1,166 @@
+[
+  {
+    "category": "user-facing-message",
+    "value": "Invalid WeakMap key"
+  },
+  {
+    "category": "feature-flag",
+    "value": "CLOSURE_FLAGS"
+  },
+  {
+    "category": "user-facing-message",
+    "value": ");function vb(a,b){a.id_115||(a.id_115={});a.id_115.severity=b};var xb=void 0,yb;function zb(a){if(yb)throw Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ");yb=function(b){B.setTimeout(function(){a(b)},0)}}function Ab(a){if(yb)try{yb(a)}catch(b){throw b.cause=a,b;}}function Bb(a){a=Error(a);vb(a,"
+  },
+  {
+    "category": "user-facing-message",
+    "value": ";throw Error(b+String(a));}return a}function $b(a){a.Df=!0;return a}var Yb=void 0;var ac=$b(function(a){return typeof a==="
+  },
+  {
+    "category": "user-facing-message",
+    "value": ")throw Error();return a}function Sc(a){if(a!=null&&typeof a!=="
+  },
+  {
+    "category": "user-facing-message",
+    "value": ")b=new a;else{b=JSON.parse(b);if(!Array.isArray(b))throw Error("
+  },
+  {
+    "category": "graphql",
+    "value": "};function qe(a){var b,c=a.ownerDocument;c=c===void 0?document:c;var d;c=(d=(b=c).querySelector)==null?void 0:d.call(b,"
+  },
+  {
+    "category": "user-facing-message",
+    "value": ",b)};function re(){this.g=se[0]}re.prototype.toString=function(){return this.g};function te(a){var b=new re;if(b instanceof re)b=b.g;else throw Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ";g=(f=ke())?f.createHTML(g):g;g=new oe(g);if(d.nodeType===1&&/^(script|style)$/i.test(d.tagName))throw Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ");if(g instanceof oe)g=g.g;else throw Error("
+  },
+  {
+    "category": "graphql",
+    "value": "),function(b,c,d){return c+d.toUpperCase()})};function ze(a){if(hb()&&ee()){var b=Yd(a);if(b){a=Ae()===0;var c=!!b.document.querySelector('meta[name=viewport][content*="
+  },
+  {
+    "category": "url",
+    "value": "http://googleads.g.doubleclick.net"
+  },
+  {
+    "category": "url",
+    "value": "http://pagead2.googlesyndication.com"
+  },
+  {
+    "category": "url",
+    "value": "https://googleads.g.doubleclick.net"
+  },
+  {
+    "category": "url",
+    "value": "https://pagead2.googlesyndication.com"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "error"
+  },
+  {
+    "category": "url",
+    "value": "https://pagead2.googlesyndication.com/pagead/gen_204?id=rcs_1"
+  },
+  {
+    "category": "url",
+    "value": "https://pagead2.googlesyndication.com/pagead/gen_204?id=a_x_i&c=FLOATING_IFRAME_ADSENSE&env="
+  },
+  {
+    "category": "url",
+    "value": "https://"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "jserror"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "}}function xg(a,b){try{var c=Wf(a instanceof Error?a:Error(String(a)));var d=d===void 0?0:d;var e,f=((e=Fc(ld(b,1)))!=null?e:d)||null;var g=g===void 0?"
+  },
+  {
+    "category": "url",
+    "value": "https://pagead2.googlesyndication.com/pagead/ping"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/pagead/gen_204?id="
+  },
+  {
+    "category": "user-facing-message",
+    "value": ");a.H.appendChild(c);b=a.g.g(c);if(!b)throw a.H.removeChild(c),Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ";default:throw Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ":a;var b=Error.call(this);this.message=b.message;"
+  },
+  {
+    "category": "user-facing-message",
+    "value": ";Error.captureStackTrace?Error.captureStackTrace(this,jm):this.stack=Error().stack||"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid responsive width from Matched Content slot "
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid height: height="
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid data-ad-layout value: "
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Unknown error"
+  },
+  {
+    "category": "feature-flag",
+    "value": "+h.height;c.google_responsive_auto_format=f.F;f.g!=null&&(c.armr=f.g);c.google_ad_resizable=!0;c.google_override_format=1;c.google_loader_features_used=128;f.na===!0&&(c.gfwrnh=f.size().height+"
+  },
+  {
+    "category": "url",
+    "value": "https://pagead2.googlesyndication.com/pagead/js/err_rep.js"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "adError"
+  },
+  {
+    "category": "url",
+    "value": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"
+  },
+  {
+    "category": "url",
+    "value": "http://www.w3.org/2000/svg"
+  },
+  {
+    "category": "storage",
+    "value": "__storage_test__"
+  },
+  {
+    "category": "url",
+    "value": "https://pagead2.googlesyndication.com/pagead/gen_204?id=a_x&xt=GENERIC_COLLAPSE_BUTTON&c=FLOATING_IFRAME_ADSENSE&env="
+  },
+  {
+    "category": "user-facing-message",
+    "value": "),k=ke(),l=k?k.createScript(h):h;var m=new pe(l);if(m instanceof pe)var n=m.g;else throw Error("
+  },
+  {
+    "category": "graphql",
+    "value": ").call(Array,c.document.querySelectorAll("
+  }
+]

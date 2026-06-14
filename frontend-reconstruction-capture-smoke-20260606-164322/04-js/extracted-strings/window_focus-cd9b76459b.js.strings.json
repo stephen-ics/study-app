@@ -1,0 +1,14 @@
+[
+  {
+    "category": "user-facing-message",
+    "value": "error"
+  },
+  {
+    "category": "graphql",
+    "value": "?a:document.querySelector('[data-jc="
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/pagead/gen_204?id=jca&jc=22&version="
+  }
+]

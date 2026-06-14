@@ -1,0 +1,46 @@
+[
+  {
+    "category": "user-facing-message",
+    "value": ",d=0,e=function(f){if(this instanceof e)throw new TypeError("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid WeakMap key"
+  },
+  {
+    "category": "user-facing-message",
+    "value": ";throw Error(a);};function fb(a,b){if(a.nodeType===1){var c="
+  },
+  {
+    "category": "user-facing-message",
+    "value": ",d=a.tagName;if(/^(script|style)$/i.test(d))throw Error(c);}a.innerHTML=L(b)};function gb(a){try{return new URL(a,window.document.baseURI)}catch(b){return new URL("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "about:invalid#zClosurez"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "error"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "//"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/pagead/gen_204?id="
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/g,"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "google_companion_error"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "<span class=\"lightText\">(login required)</span></th>"
+  }
+]

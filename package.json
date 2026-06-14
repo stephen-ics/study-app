@@ -1,0 +1,14 @@
+{
+  "name": "frontend-reconstruction-capture",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "capture": "node scripts/capture.js",
+    "install:browsers": "playwright install chromium"
+  },
+  "dependencies": {
+    "js-beautify": "^1.15.1",
+    "playwright": "^1.54.2"
+  }
+}

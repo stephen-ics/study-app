@@ -1,0 +1,238 @@
+[
+  {
+    "category": "user-facing-message",
+    "value": "AD_MANIFEST_INVALID"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "EME_ERROR_UNKNOWN"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "EME_LICENSE_UPDATE_FAILED"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "EME_NOT_SUPPORTED_ERROR"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "EME_INVALID_STATE_ERROR"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "EME_UNKNOWN_ERROR"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "DISALLOW_PROTECTED_TRACK_ERROR"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "INVALID_TRACK"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "PLAYER_INVALID_INTERNAL_STATE"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "PLAYER_MEDIA_ERROR"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "PLAYER_PLAYBACK_ERROR"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "PLAYER_TIMEOUT_ERROR"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "MEDIA_DECODING_ERROR"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "MEDIA_NETWORK_ERROR"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "LIST_PLAYER_INVALID_ARGUMENT"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "STORAGE_ERROR"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "STORAGE_FAILED_WITH_STATUS"
+  },
+  {
+    "category": "storage",
+    "value": "STORAGE_RETURNED_NO_TRACKS"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "STORAGE_TRACK_MANIFEST_FAILED"
+  },
+  {
+    "category": "storage",
+    "value": "STORAGE_TRACK_MANIFEST_EMPTY"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "STORAGE_VIDEO_MANIFEST_FAILED"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "TSV_SENDING_FAILED"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "PLAYBACK_STATS_SENDING_FAILED"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "PLAYBACK_START_SENDING_FAILED"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "}},[s.J.INVALID_SPOTIFY_KEY]:{commonName:"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "}}}},73327:(e,t,i)=>{i.d(t,{X:()=>w});var s=i(8159),_=i(13139),E=i(17211),r=i(59371),a=i(90643),n=i(7346),o=i(95560);class l extends Error{constructor(e=n.I.EME_ERROR_UNKNOWN,t,i={}){super(t),this.status=-1,this.licenseServer="
+  },
+  {
+    "category": "user-facing-message",
+    "value": ",this.debug=i}static fatal(e=n.I.EME_ERROR_UNKNOWN,t,i={}){let s=new l(e,t,i);return s.unrecoverable=!0,s}}class d extends Error{constructor(e,t){super(t),this.name="
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Failed to set MediaKeys on HTMLMediaElement"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "MediaKeySession v0.1b Error"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "InvalidState: Media keys are not attached."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Got keyerror without session."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "MediaKeySession Safari Error"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid content ID"
+  },
+  {
+    "category": "url",
+    "value": "https://spclient.wg.spotify.com"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Error from setting server certificate"
+  },
+  {
+    "category": "user-facing-message",
+    "value": ",parseResponseHeaders:!0,retry:{condition:(e,t)=>e.getStatusFamily()===t.SERVER_ERROR}}).then(e=>{var t;if(!e.body)throw TypeError("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "License update failed."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "widevine error"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Widevine license server failed to parse request."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "))}return Promise.resolve(e)},e=>(b.error(e.name),Promise.reject(l.fatal(n.I.EME_MEDIA_KEYS_NOT_SUPPORTED,e.message||"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Failed to close KeySession"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "NotSupportedError"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "InvalidStateError"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Unknown error message."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "mskeyerror"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "webkitkeyerror"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "keyerror"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "error"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "append_error"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "license_request_error"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "player_autoplay_failed"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "error_sync"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "max_list_errors_reached"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "preloading_error"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "fragment_fetch_error"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "video_manifest_resolve_failed"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "reporting_error"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "com.spotify.invalid"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "License request failed (${s||\"unknown\"})"
+  }
+]

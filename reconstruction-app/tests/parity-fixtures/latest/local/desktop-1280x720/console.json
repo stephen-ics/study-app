@@ -1,0 +1,1202 @@
+[
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "debug",
+    "text": "[vite] connecting..."
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "debug",
+    "text": "[vite] connected."
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "info",
+    "text": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "startGroupCollapsed",
+    "text": "%c[MSW] Mocking enabled. color:orangered;font-weight:bold;"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "%cDocumentation: %chttps://mswjs.io/docs font-weight:bold font-weight:normal"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Found an issue? https://github.com/mswjs/msw/issues"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Worker script URL: http://127.0.0.1:5180/mockServiceWorker.js"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Worker scope: http://127.0.0.1:5180/"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Client ID: %s (%s) 651e6232-450f-44fc-9cd7-75264a1e5e25 top-level"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "endGroup",
+    "text": "console.groupEnd"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "startGroupCollapsed",
+    "text": "[MSW] 13:17:07 GET /dev/User (%c200 OK%c) color:#69AB32 color:inherit"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Request {url: URL, method: GET, headers: Object, body: }"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "handler: HttpHandler"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Response {status: 200, statusText: OK, headers: Object, body: {\"id\":\"user_1\",\"displayName\":\"turtle\",\"greeting\":\"…n\":\"Version 3.12.2\",\"planLabel\":\"Free workspace\"}}"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "endGroup",
+    "text": "console.groupEnd"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "startGroupCollapsed",
+    "text": "[MSW] 13:17:07 GET /dev/Stats (%c200 OK%c) color:#69AB32 color:inherit"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Request {url: URL, method: GET, headers: Object, body: }"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "handler: HttpHandler"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Response {status: 200, statusText: OK, headers: Object, body: {\"minutesToday\":62,\"sessionsToday\":3,\"streakDays\":4,\"weeklyGoalMinutes\":480,\"completionRate\":0.62}}"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "endGroup",
+    "text": "console.groupEnd"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "startGroupCollapsed",
+    "text": "[MSW] 13:17:07 GET /dev/Tag (%c200 OK%c) color:#69AB32 color:inherit"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Request {url: URL, method: GET, headers: Object, body: }"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "handler: HttpHandler"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Response {status: 200, statusText: OK, headers: Object, body: [{\"id\":\"tag_1\",\"label\":\"Study\",\"color\":\"#ffb86c\"},…{\"id\":\"tag_4\",\"label\":\"Admin\",\"color\":\"#50fa7b\"}]}"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "endGroup",
+    "text": "console.groupEnd"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "startGroupCollapsed",
+    "text": "[MSW] 13:17:07 GET /dev/FocusEntry (%c200 OK%c) color:#69AB32 color:inherit"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Request {url: URL, method: GET, headers: Object, body: }"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "handler: HttpHandler"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Response {status: 200, statusText: OK, headers: Object, body: [{\"id\":\"focus_1\",\"title\":\"Draft Phase 2 component …mplete\",\"createdAt\":\"2026-06-06T14:35:00-07:00\"}]}"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "endGroup",
+    "text": "console.groupEnd"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "startGroupCollapsed",
+    "text": "[MSW] 13:17:07 GET /dev/Pref (%c200 OK%c) color:#69AB32 color:inherit"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Request {url: URL, method: GET, headers: Object, body: }"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "handler: HttpHandler"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Response {status: 200, statusText: OK, headers: Object, body: {\"activePanel\":\"pomo\",\"ambience\":\"rain\",\"showGreet…reakMinutes\":5,\"longBreakMinutes\":15,\"rounds\":4}}}"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "endGroup",
+    "text": "console.groupEnd"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "startGroupCollapsed",
+    "text": "[MSW] 13:17:07 GET /dev/Space (%c200 OK%c) color:#69AB32 color:inherit"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Request {url: URL, method: GET, headers: Object, body: }"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "handler: HttpHandler"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Response {status: 200, statusText: OK, headers: Object, body: {\"id\":\"space_1\",\"name\":\"Lo-fi city room\",\"liveBack…nd_1\",\"lastOpenedAt\":\"2026-06-06T16:44:35-07:00\"}}"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "endGroup",
+    "text": "console.groupEnd"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "startGroupCollapsed",
+    "text": "[MSW] 13:17:07 GET /dev/LiveBg (%c200 OK%c) color:#69AB32 color:inherit"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Request {url: URL, method: GET, headers: Object, body: }"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "handler: HttpHandler"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Response {status: 200, statusText: OK, headers: Object, body: {\"id\":\"background_1\",\"name\":\"Window study room\",\"i…121212\",\"#17181c\",\"#ffb86c\",\"#8be9fd\",\"#50fa7b\"]}}"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "endGroup",
+    "text": "console.groupEnd"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "startGroupCollapsed",
+    "text": "[MSW] 13:17:07 GET /dev/User (%c200 OK%c) color:#69AB32 color:inherit"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Request {url: URL, method: GET, headers: Object, body: }"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "handler: HttpHandler"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Response {status: 200, statusText: OK, headers: Object, body: {\"id\":\"user_1\",\"displayName\":\"turtle\",\"greeting\":\"…n\":\"Version 3.12.2\",\"planLabel\":\"Free workspace\"}}"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "endGroup",
+    "text": "console.groupEnd"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "startGroupCollapsed",
+    "text": "[MSW] 13:17:07 GET /dev/Stats (%c200 OK%c) color:#69AB32 color:inherit"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Request {url: URL, method: GET, headers: Object, body: }"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "handler: HttpHandler"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Response {status: 200, statusText: OK, headers: Object, body: {\"minutesToday\":62,\"sessionsToday\":3,\"streakDays\":4,\"weeklyGoalMinutes\":480,\"completionRate\":0.62}}"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "endGroup",
+    "text": "console.groupEnd"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "startGroupCollapsed",
+    "text": "[MSW] 13:17:07 GET /dev/Tag (%c200 OK%c) color:#69AB32 color:inherit"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Request {url: URL, method: GET, headers: Object, body: }"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "handler: HttpHandler"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Response {status: 200, statusText: OK, headers: Object, body: [{\"id\":\"tag_1\",\"label\":\"Study\",\"color\":\"#ffb86c\"},…{\"id\":\"tag_4\",\"label\":\"Admin\",\"color\":\"#50fa7b\"}]}"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "endGroup",
+    "text": "console.groupEnd"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "startGroupCollapsed",
+    "text": "[MSW] 13:17:07 GET /dev/FocusEntry (%c200 OK%c) color:#69AB32 color:inherit"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Request {url: URL, method: GET, headers: Object, body: }"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "handler: HttpHandler"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Response {status: 200, statusText: OK, headers: Object, body: [{\"id\":\"focus_1\",\"title\":\"Draft Phase 2 component …mplete\",\"createdAt\":\"2026-06-06T14:35:00-07:00\"}]}"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "endGroup",
+    "text": "console.groupEnd"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "startGroupCollapsed",
+    "text": "[MSW] 13:17:07 GET /dev/Pref (%c200 OK%c) color:#69AB32 color:inherit"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Request {url: URL, method: GET, headers: Object, body: }"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "handler: HttpHandler"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Response {status: 200, statusText: OK, headers: Object, body: {\"activePanel\":\"pomo\",\"ambience\":\"rain\",\"showGreet…reakMinutes\":5,\"longBreakMinutes\":15,\"rounds\":4}}}"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "endGroup",
+    "text": "console.groupEnd"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "startGroupCollapsed",
+    "text": "[MSW] 13:17:07 GET /dev/Space (%c200 OK%c) color:#69AB32 color:inherit"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Request {url: URL, method: GET, headers: Object, body: }"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "handler: HttpHandler"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Response {status: 200, statusText: OK, headers: Object, body: {\"id\":\"space_1\",\"name\":\"Lo-fi city room\",\"liveBack…nd_1\",\"lastOpenedAt\":\"2026-06-06T16:44:35-07:00\"}}"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "endGroup",
+    "text": "console.groupEnd"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "startGroupCollapsed",
+    "text": "[MSW] 13:17:07 GET /dev/LiveBg (%c200 OK%c) color:#69AB32 color:inherit"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Request {url: URL, method: GET, headers: Object, body: }"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "handler: HttpHandler"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Response {status: 200, statusText: OK, headers: Object, body: {\"id\":\"background_1\",\"name\":\"Window study room\",\"i…121212\",\"#17181c\",\"#ffb86c\",\"#8be9fd\",\"#50fa7b\"]}}"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "endGroup",
+    "text": "console.groupEnd"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "debug",
+    "text": "[vite] connecting..."
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "debug",
+    "text": "[vite] connected."
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "info",
+    "text": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "startGroupCollapsed",
+    "text": "%c[MSW] Mocking enabled. color:orangered;font-weight:bold;"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "%cDocumentation: %chttps://mswjs.io/docs font-weight:bold font-weight:normal"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Found an issue? https://github.com/mswjs/msw/issues"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Worker script URL: http://127.0.0.1:5180/mockServiceWorker.js"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Worker scope: http://127.0.0.1:5180/"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Client ID: %s (%s) 116ec58a-13d8-412d-9e35-7e78602a3eb1 top-level"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "endGroup",
+    "text": "console.groupEnd"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "startGroupCollapsed",
+    "text": "[MSW] 13:17:18 GET /dev/User (%c200 OK%c) color:#69AB32 color:inherit"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Request {url: URL, method: GET, headers: Object, body: }"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "handler: HttpHandler"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Response {status: 200, statusText: OK, headers: Object, body: {\"id\":\"user_1\",\"displayName\":\"turtle\",\"greeting\":\"…n\":\"Version 3.12.2\",\"planLabel\":\"Free workspace\"}}"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "endGroup",
+    "text": "console.groupEnd"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "startGroupCollapsed",
+    "text": "[MSW] 13:17:18 GET /dev/Stats (%c200 OK%c) color:#69AB32 color:inherit"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Request {url: URL, method: GET, headers: Object, body: }"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "handler: HttpHandler"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Response {status: 200, statusText: OK, headers: Object, body: {\"minutesToday\":62,\"sessionsToday\":3,\"streakDays\":4,\"weeklyGoalMinutes\":480,\"completionRate\":0.62}}"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "endGroup",
+    "text": "console.groupEnd"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "startGroupCollapsed",
+    "text": "[MSW] 13:17:18 GET /dev/Tag (%c200 OK%c) color:#69AB32 color:inherit"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Request {url: URL, method: GET, headers: Object, body: }"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "handler: HttpHandler"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Response {status: 200, statusText: OK, headers: Object, body: [{\"id\":\"tag_1\",\"label\":\"Study\",\"color\":\"#ffb86c\"},…{\"id\":\"tag_4\",\"label\":\"Admin\",\"color\":\"#50fa7b\"}]}"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "endGroup",
+    "text": "console.groupEnd"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "startGroupCollapsed",
+    "text": "[MSW] 13:17:18 GET /dev/FocusEntry (%c200 OK%c) color:#69AB32 color:inherit"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Request {url: URL, method: GET, headers: Object, body: }"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "handler: HttpHandler"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Response {status: 200, statusText: OK, headers: Object, body: [{\"id\":\"focus_1\",\"title\":\"Draft Phase 2 component …mplete\",\"createdAt\":\"2026-06-06T14:35:00-07:00\"}]}"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "endGroup",
+    "text": "console.groupEnd"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "startGroupCollapsed",
+    "text": "[MSW] 13:17:18 GET /dev/Pref (%c200 OK%c) color:#69AB32 color:inherit"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Request {url: URL, method: GET, headers: Object, body: }"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "handler: HttpHandler"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Response {status: 200, statusText: OK, headers: Object, body: {\"activePanel\":\"pomo\",\"ambience\":\"rain\",\"showGreet…reakMinutes\":5,\"longBreakMinutes\":15,\"rounds\":4}}}"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "endGroup",
+    "text": "console.groupEnd"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "startGroupCollapsed",
+    "text": "[MSW] 13:17:18 GET /dev/Space (%c200 OK%c) color:#69AB32 color:inherit"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Request {url: URL, method: GET, headers: Object, body: }"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "handler: HttpHandler"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Response {status: 200, statusText: OK, headers: Object, body: {\"id\":\"space_1\",\"name\":\"Lo-fi city room\",\"liveBack…nd_1\",\"lastOpenedAt\":\"2026-06-06T16:44:35-07:00\"}}"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "endGroup",
+    "text": "console.groupEnd"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "startGroupCollapsed",
+    "text": "[MSW] 13:17:18 GET /dev/LiveBg (%c200 OK%c) color:#69AB32 color:inherit"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Request {url: URL, method: GET, headers: Object, body: }"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "handler: HttpHandler"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Response {status: 200, statusText: OK, headers: Object, body: {\"id\":\"background_1\",\"name\":\"Window study room\",\"i…121212\",\"#17181c\",\"#ffb86c\",\"#8be9fd\",\"#50fa7b\"]}}"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "endGroup",
+    "text": "console.groupEnd"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "startGroupCollapsed",
+    "text": "[MSW] 13:17:18 GET /dev/User (%c200 OK%c) color:#69AB32 color:inherit"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Request {url: URL, method: GET, headers: Object, body: }"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "handler: HttpHandler"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Response {status: 200, statusText: OK, headers: Object, body: {\"id\":\"user_1\",\"displayName\":\"turtle\",\"greeting\":\"…n\":\"Version 3.12.2\",\"planLabel\":\"Free workspace\"}}"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "endGroup",
+    "text": "console.groupEnd"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "startGroupCollapsed",
+    "text": "[MSW] 13:17:18 GET /dev/Stats (%c200 OK%c) color:#69AB32 color:inherit"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Request {url: URL, method: GET, headers: Object, body: }"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "handler: HttpHandler"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Response {status: 200, statusText: OK, headers: Object, body: {\"minutesToday\":62,\"sessionsToday\":3,\"streakDays\":4,\"weeklyGoalMinutes\":480,\"completionRate\":0.62}}"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "endGroup",
+    "text": "console.groupEnd"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "startGroupCollapsed",
+    "text": "[MSW] 13:17:18 GET /dev/Tag (%c200 OK%c) color:#69AB32 color:inherit"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Request {url: URL, method: GET, headers: Object, body: }"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "handler: HttpHandler"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Response {status: 200, statusText: OK, headers: Object, body: [{\"id\":\"tag_1\",\"label\":\"Study\",\"color\":\"#ffb86c\"},…{\"id\":\"tag_4\",\"label\":\"Admin\",\"color\":\"#50fa7b\"}]}"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "endGroup",
+    "text": "console.groupEnd"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "startGroupCollapsed",
+    "text": "[MSW] 13:17:18 GET /dev/FocusEntry (%c200 OK%c) color:#69AB32 color:inherit"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Request {url: URL, method: GET, headers: Object, body: }"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "handler: HttpHandler"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Response {status: 200, statusText: OK, headers: Object, body: [{\"id\":\"focus_1\",\"title\":\"Draft Phase 2 component …mplete\",\"createdAt\":\"2026-06-06T14:35:00-07:00\"}]}"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "endGroup",
+    "text": "console.groupEnd"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "startGroupCollapsed",
+    "text": "[MSW] 13:17:18 GET /dev/Pref (%c200 OK%c) color:#69AB32 color:inherit"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Request {url: URL, method: GET, headers: Object, body: }"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "handler: HttpHandler"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Response {status: 200, statusText: OK, headers: Object, body: {\"activePanel\":\"pomo\",\"ambience\":\"rain\",\"showGreet…reakMinutes\":5,\"longBreakMinutes\":15,\"rounds\":4}}}"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "endGroup",
+    "text": "console.groupEnd"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "startGroupCollapsed",
+    "text": "[MSW] 13:17:18 GET /dev/Space (%c200 OK%c) color:#69AB32 color:inherit"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Request {url: URL, method: GET, headers: Object, body: }"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "handler: HttpHandler"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Response {status: 200, statusText: OK, headers: Object, body: {\"id\":\"space_1\",\"name\":\"Lo-fi city room\",\"liveBack…nd_1\",\"lastOpenedAt\":\"2026-06-06T16:44:35-07:00\"}}"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "endGroup",
+    "text": "console.groupEnd"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "startGroupCollapsed",
+    "text": "[MSW] 13:17:18 GET /dev/LiveBg (%c200 OK%c) color:#69AB32 color:inherit"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Request {url: URL, method: GET, headers: Object, body: }"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "handler: HttpHandler"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Response {status: 200, statusText: OK, headers: Object, body: {\"id\":\"background_1\",\"name\":\"Window study room\",\"i…121212\",\"#17181c\",\"#ffb86c\",\"#8be9fd\",\"#50fa7b\"]}}"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "endGroup",
+    "text": "console.groupEnd"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "debug",
+    "text": "[vite] connecting..."
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "debug",
+    "text": "[vite] connected."
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "info",
+    "text": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "startGroupCollapsed",
+    "text": "%c[MSW] Mocking enabled. color:orangered;font-weight:bold;"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "%cDocumentation: %chttps://mswjs.io/docs font-weight:bold font-weight:normal"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Found an issue? https://github.com/mswjs/msw/issues"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Worker script URL: http://127.0.0.1:5180/mockServiceWorker.js"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Worker scope: http://127.0.0.1:5180/"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Client ID: %s (%s) a422462d-9585-4ec5-80f3-82a58363c132 top-level"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "endGroup",
+    "text": "console.groupEnd"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "startGroupCollapsed",
+    "text": "[MSW] 13:17:24 GET /dev/User (%c200 OK%c) color:#69AB32 color:inherit"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Request {url: URL, method: GET, headers: Object, body: }"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "handler: HttpHandler"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Response {status: 200, statusText: OK, headers: Object, body: {\"id\":\"user_1\",\"displayName\":\"turtle\",\"greeting\":\"…n\":\"Version 3.12.2\",\"planLabel\":\"Free workspace\"}}"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "endGroup",
+    "text": "console.groupEnd"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "startGroupCollapsed",
+    "text": "[MSW] 13:17:24 GET /dev/Stats (%c200 OK%c) color:#69AB32 color:inherit"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Request {url: URL, method: GET, headers: Object, body: }"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "handler: HttpHandler"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Response {status: 200, statusText: OK, headers: Object, body: {\"minutesToday\":62,\"sessionsToday\":3,\"streakDays\":4,\"weeklyGoalMinutes\":480,\"completionRate\":0.62}}"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "endGroup",
+    "text": "console.groupEnd"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "startGroupCollapsed",
+    "text": "[MSW] 13:17:24 GET /dev/Tag (%c200 OK%c) color:#69AB32 color:inherit"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Request {url: URL, method: GET, headers: Object, body: }"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "handler: HttpHandler"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Response {status: 200, statusText: OK, headers: Object, body: [{\"id\":\"tag_1\",\"label\":\"Study\",\"color\":\"#ffb86c\"},…{\"id\":\"tag_4\",\"label\":\"Admin\",\"color\":\"#50fa7b\"}]}"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "endGroup",
+    "text": "console.groupEnd"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "startGroupCollapsed",
+    "text": "[MSW] 13:17:24 GET /dev/FocusEntry (%c200 OK%c) color:#69AB32 color:inherit"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Request {url: URL, method: GET, headers: Object, body: }"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "handler: HttpHandler"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Response {status: 200, statusText: OK, headers: Object, body: [{\"id\":\"focus_1\",\"title\":\"Draft Phase 2 component …mplete\",\"createdAt\":\"2026-06-06T14:35:00-07:00\"}]}"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "endGroup",
+    "text": "console.groupEnd"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "startGroupCollapsed",
+    "text": "[MSW] 13:17:24 GET /dev/Pref (%c200 OK%c) color:#69AB32 color:inherit"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Request {url: URL, method: GET, headers: Object, body: }"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "handler: HttpHandler"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Response {status: 200, statusText: OK, headers: Object, body: {\"activePanel\":\"pomo\",\"ambience\":\"rain\",\"showGreet…reakMinutes\":5,\"longBreakMinutes\":15,\"rounds\":4}}}"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "endGroup",
+    "text": "console.groupEnd"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "startGroupCollapsed",
+    "text": "[MSW] 13:17:24 GET /dev/Space (%c200 OK%c) color:#69AB32 color:inherit"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Request {url: URL, method: GET, headers: Object, body: }"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "handler: HttpHandler"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "log",
+    "text": "Response {status: 200, statusText: OK, headers: Object, body: {\"id\":\"space_1\",\"name\":\"Lo-fi city room\",\"liveBack…nd_1\",\"lastOpenedAt\":\"2026-06-06T16:44:35-07:00\"}}"
+  },
+  {
+    "target": "local",
+    "viewport": "desktop-1280x720",
+    "type": "endGroup",
+    "text": "console.groupEnd"
+  }
+]

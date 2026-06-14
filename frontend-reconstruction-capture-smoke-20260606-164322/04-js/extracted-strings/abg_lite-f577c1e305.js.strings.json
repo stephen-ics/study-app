@@ -1,0 +1,38 @@
+[
+  {
+    "category": "feature-flag",
+    "value": "CLOSURE_FLAGS"
+  },
+  {
+    "category": "user-facing-message",
+    "value": ")b=new a;else{b=JSON.parse(b);if(!Array.isArray(b))throw Error("
+  },
+  {
+    "category": "graphql",
+    "value": "?b.getElementById(a):a}function sb(a){var b=document;if(b.getElementsByClassName)a=b.getElementsByClassName(a)[0];else{b=document;var c;a?c=b.querySelector(a?"
+  },
+  {
+    "category": "graphql",
+    "value": "):c=(a?b.querySelectorAll(a?"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "error"
+  },
+  {
+    "category": "url",
+    "value": "https://"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/pagead/gen_204?id=jca&jc=60&version="
+  },
+  {
+    "category": "user-facing-message",
+    "value": "jserror"
+  },
+  {
+    "category": "graphql",
+    "value": ");e.src=f;var h;f=e.ownerDocument;f=f===void 0?document:f;var d;f=(d=(h=f).querySelector)==null?void 0:d.call(h,"
+  }
+]

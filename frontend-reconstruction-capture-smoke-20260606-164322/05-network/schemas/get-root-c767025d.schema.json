@@ -1,0 +1,21 @@
+{
+  "type": "object",
+  "properties": {
+    "dealer-g2": {
+      "type": "array",
+      "lengthObserved": 4,
+      "items": {
+        "type": "string",
+        "example": "guc3-dealer.g2.spotify.com:443"
+      }
+    },
+    "spclient": {
+      "type": "array",
+      "lengthObserved": 4,
+      "items": {
+        "type": "string",
+        "example": "guc3-spclient.spotify.com:443"
+      }
+    }
+  }
+}

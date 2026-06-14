@@ -1,0 +1,21 @@
+{
+  "method": "GET",
+  "path": "/dev/FocusStats",
+  "queryParamNames": [
+    "owner"
+  ],
+  "statuses": [
+    200
+  ],
+  "relatedRoutes": [
+    "unknown",
+    "https://www.wonderspace.app/p"
+  ],
+  "requestBody": null,
+  "responseBody": null,
+  "responseSchema": null,
+  "authRequirement": "unknown; captured in browser context without storing token",
+  "pagination": "not observed",
+  "sortingFiltering": "observed hint",
+  "uploadDownload": "not observed"
+}

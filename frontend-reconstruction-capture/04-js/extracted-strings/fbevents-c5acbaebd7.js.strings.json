@@ -1,0 +1,654 @@
+[
+  {
+    "category": "user-facing-message",
+    "value": "Facebook Pixel Error"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "))return t;if(t!==void 0)throw new TypeError("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ");return s(e)}function s(e){if(e===void 0)throw new ReferenceError("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "&&t!==null)throw new TypeError("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ")throw new TypeError("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "]!=null)return Array.from(e)}function x(e){if(Array.isArray(e))return H(e)}function $(e,t){if(!(e instanceof t))throw new TypeError("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ")return r;throw new TypeError("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "?String:Number)(e)}function A(e,t){O(e,t),t.add(e)}function F(e,t,n){O(e,t),t.set(e,n)}function O(e,t){if(t.has(e))throw new TypeError("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "?e===t:e.has(t))return arguments.length<3?t:n;throw new TypeError("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "){n&&(e=n);var r=0,o=function(){};return{s:o,n:function(){return r>=e.length?{done:!0}:{done:!1,value:e[r++]}},e:function(t){throw t},f:o}}throw new TypeError("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ",invalidParamName:"
+  },
+  {
+    "category": "user-facing-message",
+    "value": ",invalidParamValue:e,params:[e,n,o,a]});return}t.trigger(e,l,s,typeof a=="
+  },
+  {
+    "category": "user-facing-message",
+    "value": ")?s==null||s.length==0?e.logUserError({pixelID:o||"
+  },
+  {
+    "category": "storage",
+    "value": "WebStorage"
+  },
+  {
+    "category": "storage",
+    "value": "WebStorageMutex"
+  },
+  {
+    "category": "user-facing-message",
+    "value": ",value:function(t,n){n?this.markItemAsCompleted(t):this.markItemAsFailed(t)}},{key:"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "REQUIRED_PARAM_MISSING"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "INVALID_PIXEL_ID"
+  },
+  {
+    "category": "graphql",
+    "value": ").concat(i.toPayload().toQueryString())};function j(e){var t=e.pixelID,n=e.version,r=e.releaseSegment,o=e.domain,a=e.noMin;d.loadJSFile(z({pixelID:t,version:n,releaseSegment:r,noMin:a,domain:o}))}var K=(function(){function o(e,t){var n=this;$(this,o),S(this,"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "||!G(n))throw new Error('Invalid Argument: "
+  },
+  {
+    "category": "feature-flag",
+    "value": " is not a valid opt-in feature');return G(n)&&(this.optIns.optIn(t,n,r),T([n].concat(I(V[n]||[])),function(t){H[t]&&T(H[t],function(t){return e.fbq.loadPlugin(t)})})),this}},{key:"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "};return i==null?w(d):M(new Error(d.type+"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "});else throw new Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ")}if(!t.pixelId||!t.pixelId.length)throw new Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ");else throw new Error("
+  },
+  {
+    "category": "feature-flag",
+    "value": "signalsFBEventsFeatureGate"
+  },
+  {
+    "category": "url",
+    "value": "https://connect.facebook.net/"
+  },
+  {
+    "category": "url",
+    "value": "https://gw.conversionsapigateway.com"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Meta Pixel Error"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "INVALID_FBQ_METHOD"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "INVALID_FBQ_METHOD_PARAMETER"
+  },
+  {
+    "category": "user-facing-message",
+    "value": " has an invalid value of "
+  },
+  {
+    "category": "user-facing-message",
+    "value": "INVALID_JSON_LD"
+  },
+  {
+    "category": "user-facing-message",
+    "value": ":{var T=e.invalidParamName;return"
+  },
+  {
+    "category": "user-facing-message",
+    "value": ":{var D=e.error;return"
+  },
+  {
+    "category": "user-facing-message",
+    "value": ".concat(D)}default:return O(new Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ")};function P(e){var t=e.toString(),n=null,r=null;return s(e,Error)&&(n=e.fileName,r=e.stackTrace||e.stack),{str:t,fileName:n,stack:r}}function N(){var t=e.fbq.instance.pluginConfig.get(null,"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "||n(e.location.href,t.referrer)||e.fbq.alwaysLogErrors}function A(t,n,r,o,a,i){try{if(N()||e.fbq&&e.fbq.disableErrorLogging||!w())return;var l=new c(null);o!=null&&o!=="
+  },
+  {
+    "category": "user-facing-message",
+    "value": ",logMessage:r,logType:k,error:t,pixelId:o,url:e.location.href},"
+  },
+  {
+    "category": "url",
+    "value": "https://www.facebook.com/tr/"
+  },
+  {
+    "category": "url",
+    "value": "https://www.instagram.com/tr/"
+  },
+  {
+    "category": "url",
+    "value": "https://www.facebook.com/privacy_1/pixel/register/trigger/"
+  },
+  {
+    "category": "url",
+    "value": "https://www.facebook.com/privacy_1/topics/registration/"
+  },
+  {
+    "category": "user-facing-message",
+    "value": ");if(r.length!==s&&r.length!==u)return null;var a=R(r,5),i=a[0],p=a[1],f=a[2],h=a[3],y=a[4];if(y!=null){if(y.length!==d&&y.length!==m)throw new Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ");if(y.length===d&&!c.includes(y))throw new Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ")}if(i!==l)if(i.includes(l))t(new Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ")),n,g);else throw new Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "));var C=parseInt(p,10);if(isNaN(C))throw new Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "));var b=parseInt(f,10);if(isNaN(b))throw new Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ")throw new Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ",d),l(u).then(function(n){e.markItemAsCompleted(t)}).catch(function(n){e.markItemAsFailed(t)})}function T(e,t,n,r){var o,a=t.item,l=a.eventName,s=a.eventData,u=x(l,(o=s==null?void 0:s.eventID)!==null&&o!==void 0?o:"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid pluginAPI registered "
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid plugin registered "
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid plugin name: "
+  },
+  {
+    "category": "user-facing-message",
+    "value": "AbortError"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "SecurityError"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "TypeError"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "+g;if(l||h.length<c()){var y=new Image;r!=null&&r.errorHandler!=null&&(y.onerror=r.errorHandler);var C=n.trigger(e);return i(C,function(e){return e})&&(y.referrerPolicy="
+  },
+  {
+    "category": "user-facing-message",
+    "value": ".slice);t.exports=function(e){return a(o(e),8,-1)}},266:function(t,n,r){var e=r(182),o=r(5809),a=r(6731),i=r(954),l=TypeError,s=function(n){return function(t,r,s,u){e(r);var c=o(t),d=a(c),m=i(c),p=n?m-1:0,_=n?-1:1;if(s<2)for(;;){if(p in d){u=d[p],p+=_;break}if(p+=_,n?p<0:m<=p)throw l("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ")}},5923:function(t,n,r){var e=r(5856),o=TypeError;t.exports=function(t){if(e(t))throw o("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ");return t}},6002:function(t,n,r){var e=r(1731);t.exports=e},6034:function(t,n,r){var e=r(3057),o=r(2073),a=r(5774),i=TypeError;t.exports=function(t,n){var r,l;if(n==="
+  },
+  {
+    "category": "user-facing-message",
+    "value": " required"
+  },
+  {
+    "category": "url",
+    "value": "http://schema.org"
+  },
+  {
+    "category": "graphql",
+    "value": ";if((D.CAN_USE_SCOPE||!n.match(T))&&!e)try{return t.querySelectorAll(n)}catch(e){return[]}var r=n;e&&(r="
+  },
+  {
+    "category": "graphql",
+    "value": "+Date.now(),o=!0);try{return t.querySelectorAll(r.replace(T,"
+  },
+  {
+    "category": "graphql",
+    "value": ");try{x.querySelectorAll("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "]!=null)return Array.from(e)})(e)||W(e)||(function(){throw new TypeError("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ");if(r.length<2)throw new Error("
+  },
+  {
+    "category": "graphql",
+    "value": "})(t))in e?Object.defineProperty(e,t,{value:n,enumerable:!0,configurable:!0,writable:!0}):e[t]=n,e}var ee=function(){var e=w()(y()(L()(b()(t.querySelectorAll("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "}var ue=(function(){return e=function e(n){(function(e,t){if(!(e instanceof t))throw new TypeError("
+  },
+  {
+    "category": "graphql",
+    "value": ",get:function(){var e=this;return{get:function(n){if(e._parsedQuery!=null)return e._parsedQuery[n]||null;var t=e._anchorElement.search;if(t==="
+  },
+  {
+    "category": "graphql",
+    "value": "||t==null)return e._parsedQuery={},null;var r=t[0]==="
+  },
+  {
+    "category": "graphql",
+    "value": "?t.substring(1):t;return e._parsedQuery=w()(r.split("
+  },
+  {
+    "category": "graphql",
+    "value": ");return n==null||n.length!==2?e:ae(ae({},e),{},ie({},decodeURIComponent(n[0]),decodeURIComponent(n[1])))},{}),e._parsedQuery[n]||null}}}},{key:"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "]!=null)return Array.from(e)})(e)||pe(e)||(function(){throw new TypeError("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "};default:throw new Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ":var n;if(e.extractor_1==null)throw new Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ");var r=e.extractor_1;if(r.parameter_type)throw new Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ":var o;if(e.extractor_1==null)throw new Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ");var a=e.extractor_1;if(a.parameter_1)throw new Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ":var i;if(e.extractor_1==null)throw new Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ");var l=e.extractor_1;if(l.parameter_1)throw new Error("
+  },
+  {
+    "category": "role-permission",
+    "value": "[role*=button]"
+  },
+  {
+    "category": "url",
+    "value": "https://wa.me/"
+  },
+  {
+    "category": "graphql",
+    "value": ").trim().toLowerCase())||Xe(e)||e.querySelector("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ");return(function(e){if(e===void 0)throw new ReferenceError("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ";return(function(e,t){if(!(e instanceof t))throw new TypeError("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ",{writable:!1}),n;var n,r,o})(wt(Error));function Ut(){return function(e){if(e==null||!Array.isArray(e))throw new qt;return e}}function Vt(e,t){try{return t(e)}catch(e){if(e.name==="
+  },
+  {
+    "category": "graphql",
+    "value": ")};return(t instanceof HTMLInputElement||t instanceof HTMLSelectElement||t instanceof HTMLTextAreaElement||t instanceof HTMLButtonElement)&&(c.name=t.name,c.value=t.value),t instanceof HTMLAnchorElement&&(c.name=t.name),c},qn=function(){var e=t.querySelector("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "){for(var o=2;o<6&&sr(e[t+o]);)o++;o===6?(n+=e.slice(t,t+6),t+=6):t+o>=e.length?t=e.length:(function(){var n=e.slice(t,t+6);throw new Error('Invalid unicode character "
+  },
+  {
+    "category": "user-facing-message",
+    "value": "||(function(e){throw new Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ")}function k(){throw new Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ".concat(t))}function I(){throw new Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ".concat(t))}(function(){throw new Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "||/^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)?Fr(e,t):void 0}})(e)||(function(){throw new TypeError("
+  },
+  {
+    "category": "url",
+    "value": "https://schema.org/product"
+  },
+  {
+    "category": "url",
+    "value": "http://schema.org/product"
+  },
+  {
+    "category": "url",
+    "value": "https://schema.org/offer"
+  },
+  {
+    "category": "url",
+    "value": "http://schema.org/offer"
+  },
+  {
+    "category": "url",
+    "value": "https://schema.org/aggregateoffer"
+  },
+  {
+    "category": "url",
+    "value": "http://schema.org/aggregateoffer"
+  },
+  {
+    "category": "url",
+    "value": "https://schema.org/aggregaterating"
+  },
+  {
+    "category": "url",
+    "value": "http://schema.org/aggregaterating"
+  },
+  {
+    "category": "url",
+    "value": "https://schema.org/brand"
+  },
+  {
+    "category": "url",
+    "value": "http://schema.org/brand"
+  },
+  {
+    "category": "graphql",
+    "value": "&&Qr.includes(r.toLowerCase()))return n}if(n===t)return t;n=n.parentElement}return t})(e,t)===t}function To(e){for(var t=e.querySelectorAll("
+  },
+  {
+    "category": "graphql",
+    "value": ");)a=a.parentElement;a===e&&n.push(o)}return n}function Do(){var e=arguments.length>0&&arguments[0]!==void 0&&arguments[0],n=arguments.length>1&&arguments[1]!==void 0&&arguments[1],r=t.querySelectorAll("
+  },
+  {
+    "category": "graphql",
+    "value": "&&i.forEach(function(e){var r=e.setDefault,o=e.itempropsLowerCase;(0,e.getDefault)()==null&&o.includes(t.toLowerCase())&&r(n)})}});var s=Ur(e.querySelectorAll("
+  },
+  {
+    "category": "graphql",
+    "value": ",e.id?e.id:n)}),Uo(l={currency:a},!0,u)}var c={};if(t)for(var m=e.querySelectorAll("
+  },
+  {
+    "category": "graphql",
+    "value": "){for(var f={},g=p.querySelectorAll("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ")try{if((u+=p.length)>Gr)return Uo(a.automaticParameters,e,c),Vo(a.productContents,o,[d]),{extractedProperties:i,invalidInnerTexts:l,productMetadata:a};for(var _=wo(p,n),f=0;f<_.length;f++){var g=_[f];Wo(_,jo(g,["
+  },
+  {
+    "category": "user-facing-message",
+    "value": "))}catch(t){throw new Error("
+  },
+  {
+    "category": "graphql",
+    "value": "}var Yo={description:!0,keywords:!0};function Jo(){var e=arguments.length>0&&arguments[0]!==void 0&&arguments[0],n=t.querySelector("
+  },
+  {
+    "category": "graphql",
+    "value": ")){var o=t.querySelector('meta[property="
+  },
+  {
+    "category": "graphql",
+    "value": ");a&&(r=a)}}var i={title:We(r,Hr)},l=(function(){var e=t.querySelector('meta[property="
+  },
+  {
+    "category": "graphql",
+    "value": ")return o.substring(0,Zo)}var a=t.querySelector('meta[http-equiv="
+  },
+  {
+    "category": "graphql",
+    "value": ")return i.substring(0,Zo)}return null})();l!=null&&(i.locale=l);for(var s=t.querySelectorAll("
+  },
+  {
+    "category": "url",
+    "value": "https://connect.facebook.net/log/fbevents_1/"
+  },
+  {
+    "category": "user-facing-message",
+    "value": ",String(a)),r(l,{ignoreRequestLengthCheck:!0,url:c})}catch(e){t.logError(e)}}function m(e){d("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ",e}return u(t,e),N(t)})(c(Error));function s(e){return Object.values(e)}function d(){return function(e){if(typeof e!="
+  },
+  {
+    "category": "user-facing-message",
+    "value": "FBEventsCoercionError"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Assertion failed"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Validation failed for value: "
+  },
+  {
+    "category": "graphql",
+    "value": "QUERY_PARAM_REGEX"
+  },
+  {
+    "category": "user-facing-message",
+    "value": ".concat(r);if(!this._piiTranslator)throw new Error("
+  },
+  {
+    "category": "graphql",
+    "value": ",query:"
+  },
+  {
+    "category": "user-facing-message",
+    "value": ");if(n.subdomainIndex==null)throw new Error("
+  },
+  {
+    "category": "storage",
+    "value": "),l=i.getLocalStorage,s=t(),u=null,c=!1;function d(){return c||(c=!0,u=l()),u}function m(e){return n+e}function p(){return"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "?String:Number)(e)}function d(e,t){if(!(e instanceof t))throw new TypeError("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ");return _(e)}function _(e){if(e===void 0)throw new ReferenceError("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "}),new Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid key format, expected bracket notation like 'ud[em]' but got: "
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/signals/iwl.js"
+  },
+  {
+    "category": "url",
+    "value": "https://"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/signals/iwl.js?pixel_id="
+  },
+  {
+    "category": "url",
+    "value": "https://www.facebook.com/tr"
+  },
+  {
+    "category": "storage",
+    "value": "FACEBOOK_IWL_CONFIG_STORAGE_KEY"
+  },
+  {
+    "category": "user-facing-message",
+    "value": ")&&n.rl.length>0){var g=new URL(n.rl),h=a(u,g,p,l,m);d&&h.length>0&&(g.search=h,n.rl=g.toString())}d&&i.logUserError({type:"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "[ClientHint Error] getHighEntropyValues returned null from Android Chrome source"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "[ClientHint Error] UserAgentData coerce error"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "[ClientHint Error] Fetch error: "
+  },
+  {
+    "category": "user-facing-message",
+    "value": "INVALID_PARAM_FORMAT"
+  },
+  {
+    "category": "user-facing-message",
+    "value": ")}function g(e){if(Array.isArray(e))return e}function h(e){return v(e)||b(e)||C(e)||y()}function y(){throw new TypeError("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "&&j(t[n])&&j(u.get(n))){var r=u.get(n),o=s(s({},r),t[n]);u.replaceEntry(n,o)}else{var a=me.isInMetaQEControl(e==null?void 0:e.id);if(a)throw new Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "));var i=u.get(n),l=t!=null?t[n]:null;Ce(i===l?new Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ")):new Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "fix_fbevent_uri_error"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "fix_missing_event_name_error"
+  },
+  {
+    "category": "storage",
+    "value": "get_keywords_from_local_storage"
+  },
+  {
+    "category": "feature-flag",
+    "value": "SignalsFBEventsBlockFlags"
+  },
+  {
+    "category": "feature-flag",
+    "value": "SignalsFBEventsFeatureCounter"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "SignalsFBEventsMicrodataErrors"
+  },
+  {
+    "category": "graphql",
+    "value": "AllowableQueryBucketizedValues"
+  },
+  {
+    "category": "graphql",
+    "value": "AllowableQueryKeys"
+  },
+  {
+    "category": "graphql",
+    "value": "AllowableQueryValues"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid Argument: \""
+  },
+  {
+    "category": "feature-flag",
+    "value": "\" is not a valid opt-in feature"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "\" has an invalid value of \""
+  },
+  {
+    "category": "user-facing-message",
+    "value": ".\")}case\"PII_INVALID_TYPE\":{var v=e.key_type,S=e.key_val;return\"An invalid \".concat(v,\" was specified for "
+  },
+  {
+    "category": "user-facing-message",
+    "value": "t call method on \"+t);return t}},8934:function(t,n,r){var e=r(2073),o=String,a=TypeError;t.exports=function(t){if(G(t)==\"object\"||e(t))return t;throw a(\"Can"
+  },
+  {
+    "category": "url",
+    "value": "http://"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid unicode character \""
+  },
+  {
+    "category": "user-facing-message",
+    "value": "\"]),o()||(function(){throw new Error(\"Unexpected end of json string at position \".concat(e.length))})(),s([\""
+  }
+]

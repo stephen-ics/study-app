@@ -1,0 +1,42 @@
+[
+  {
+    "category": "feature-flag",
+    "value": "CLOSURE_FLAGS"
+  },
+  {
+    "category": "user-facing-message",
+    "value": ",Error(b+String(a));return a}function H(a){a.da=!0;return a}var na=void 0,oa=H(a=>a!==null&&a!==void 0);var pa=H(a=>typeof a==="
+  },
+  {
+    "category": "url",
+    "value": "https://"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "jserror"
+  },
+  {
+    "category": "user-facing-message",
+    "value": ")b=new a;else{b=JSON.parse(b);if(!Array.isArray(b))throw Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ",result:a,closeAfterError:d}:{eventType:"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "adError"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "){var d=a.document.getElementById(c);if(d==null)throw Error(`no creative iframe for id ${c}`);a=()=>{xb(d.contentWindow).resolve(b)};d.contentWindow==null?d.addEventListener("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ",a):a()}};var Hb;Hb=kb(T,953,a=>{var b=window,c=T,d=S;a=qb(a.config);c=new Fb(a,b,c,d);J(a,4)||c.init();Gb(b,J(a,4)?null:c,a)});Ra=105;var Ib=Ta(105,document.currentScript);if(Ib==null)throw Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "FullscreenApi usage error: '${b}'. See ApiError in fullscreen/proto/enums.proto for details"
+  }
+]

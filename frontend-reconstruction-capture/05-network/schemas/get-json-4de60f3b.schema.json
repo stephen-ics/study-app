@@ -1,0 +1,113 @@
+{
+  "type": "object",
+  "properties": {
+    "ip": {
+      "type": "string",
+      "example": "192.145.118.81"
+    },
+    "network": {
+      "type": "string",
+      "example": "192.145.118.0/24"
+    },
+    "version": {
+      "type": "string",
+      "example": "IPv4"
+    },
+    "city": {
+      "type": "string",
+      "example": "Santa Clara"
+    },
+    "region": {
+      "type": "string",
+      "example": "California"
+    },
+    "region_code": {
+      "type": "string",
+      "example": "CA"
+    },
+    "country": {
+      "type": "string",
+      "example": "US"
+    },
+    "country_name": {
+      "type": "string",
+      "example": "United States"
+    },
+    "country_code": {
+      "type": "string",
+      "example": "US"
+    },
+    "country_code_iso3": {
+      "type": "string",
+      "example": "USA"
+    },
+    "country_capital": {
+      "type": "string",
+      "example": "Washington"
+    },
+    "country_tld": {
+      "type": "string",
+      "example": ".us"
+    },
+    "continent_code": {
+      "type": "string",
+      "example": "NA"
+    },
+    "in_eu": {
+      "type": "boolean",
+      "example": false
+    },
+    "postal": {
+      "type": "string",
+      "example": "95050"
+    },
+    "latitude": {
+      "type": "number",
+      "example": 37.35411
+    },
+    "longitude": {
+      "type": "number",
+      "example": -121.95524
+    },
+    "timezone": {
+      "type": "string",
+      "example": "America/los_1"
+    },
+    "utc_offset": {
+      "type": "string",
+      "example": "-0700"
+    },
+    "country_calling_code": {
+      "type": "string",
+      "example": "+1"
+    },
+    "currency": {
+      "type": "string",
+      "example": "USD"
+    },
+    "currency_name": {
+      "type": "string",
+      "example": "Dollar"
+    },
+    "languages": {
+      "type": "string",
+      "example": "en-US,es-US,haw,fr"
+    },
+    "country_area": {
+      "type": "number",
+      "example": 9629091
+    },
+    "country_population": {
+      "type": "number",
+      "example": 327167434
+    },
+    "asn": {
+      "type": "string",
+      "example": "AS141039"
+    },
+    "org": {
+      "type": "string",
+      "example": "PacketHub S.A."
+    }
+  }
+}

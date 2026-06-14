@@ -1,0 +1,539 @@
+{
+  "localStorage": {
+    "wonderspace_focusEty_map": [
+      [
+        "2026-06-06",
+        {
+          "t": {
+            "break": [
+              "",
+              ""
+            ]
+          },
+          "m": "4",
+          "cAt": "2026-06-06T22:21:47.769Z",
+          "uAt": "2026-06-06T22:26:54.276Z",
+          "userID": "[REDACTED]",
+          "e": "15.43",
+          "owner": "[REDACTED]",
+          "id": "[REDACTED]",
+          "d": "2026-06-06",
+          "c": "2",
+          "s": "15.35"
+        }
+      ],
+      [
+        "info",
+        {
+          "start": "2026-05-07",
+          "end": "2026-06-06"
+        }
+      ]
+    ],
+    "google_adsense_settings": {
+      "ca-pub-6709866585494666": [
+        "ca-pub-6709866585494666",
+        [
+          [
+            "1"
+          ]
+        ]
+      ]
+    },
+    "wonderspace_pref_animation": {
+      "isRaining": "",
+      "isSnowing": "[REDACTED]"
+    },
+    "ws_profile_pic_cache": {
+      "version": "1.0",
+      "data": {
+        "link": "https://ws-workspace-storage-094019.s3.ap-southeast-1.amazonaws.com/defaults/defaultProfile.jpg$1[REDACTED]$1[REDACTED]$1[REDACTED]$1[REDACTED]$1[REDACTED]$1[REDACTED]$1[REDACTED]$1[REDACTED]$1[REDACTED]$1[REDACTED]",
+        "expiresAt": "1780790366453"
+      },
+      "lastUpdated": "1780789467571"
+    },
+    "CognitoIdentityServiceProvider.[REDACTED_USER].userData": {
+      "UserAttributes": [
+        {
+          "Name": "email",
+          "Value": "[REDACTED]"
+        },
+        {
+          "Name": "email_verified",
+          "Value": "true"
+        },
+        {
+          "Name": "custom:username",
+          "Value": "[REDACTED_USER]"
+        },
+        {
+          "Name": "custom:newuser",
+          "Value": "0"
+        },
+        {
+          "Name": "sub",
+          "Value": "[REDACTED]"
+        }
+      ],
+      "Username": "[REDACTED]"
+    },
+    "wonderspace_user_background": "default",
+    "wonderspace_stats_trackStats": "",
+    "wonderspace_pref_liveBgSettings": {
+      "isActive": "",
+      "vidId": "q8nPaqfRm_c"
+    },
+    "amplify-signin-with-hostedUI": "",
+    "wonderspace_pref_is12Hr": "true",
+    "wonderspace_pref_focus_quickCreate": "",
+    "onboarding_geo_cache": {
+      "country": "US",
+      "ts": "1780789459425"
+    },
+    "wonderspace_focusStats_focusStatsObj": {
+      "totalFocusTime": "63",
+      "longestFocus": "59",
+      "tJEty": "3",
+      "totalFocusCount": "3",
+      "createdAt": "2026-06-06T22:16:09.929Z",
+      "owner": "[REDACTED]",
+      "updatedAt": "2026-06-06T23:37:38.816Z",
+      "focTimeTdy": "",
+      "id": "[REDACTED]"
+    },
+    "wonderspace_mood_score": [
+      [
+        "2026-06-06",
+        {
+          "owner": "[REDACTED]",
+          "m": {
+            "⚡": "3"
+          },
+          "d": "2026-06-06",
+          "cAt": "2026-06-06T22:26:13.734Z",
+          "c": "3",
+          "id": "[REDACTED]",
+          "uAt": "2026-06-06T23:37:38.876Z"
+        }
+      ],
+      [
+        "info",
+        {
+          "start": "2026-05-06",
+          "end": "2026-06-06"
+        }
+      ]
+    ],
+    "wonderspace_user_activeHr": {
+      "start": "00:00",
+      "end": "23:59",
+      "dur": "1439"
+    },
+    "wonderspace_bg_limitRemaining": {
+      "time": "45",
+      "date": "2026-06-06"
+    },
+    "wonderspace_pref_useLegacyPomo": "true",
+    "lastExternalReferrer": "empty",
+    "CognitoIdentityServiceProvider.[REDACTED_USER].LastAuthUser": "[REDACTED]",
+    "wonderspace_user_premCancelLastShown": "Sat Jun 06 2026 16:44:20 GMT-0700 (Pacific Daylight Time)",
+    "wonderspace_focusStats_lastSyncedDate": "Sat Jun 06 2026 16:44:38 GMT-0700 (Pacific Daylight Time)",
+    "wonderspace_pref_timerSettings": {
+      "focus_minutes": "25",
+      "short_break_minutes": "05",
+      "long_break_minutes": "15",
+      "cycles": "4",
+      "isTimerSmall": "",
+      "isAlarmActive": "true",
+      "alarmSound": "Default",
+      "volume": "50",
+      "isNotify": "",
+      "isAutoStartBreak": "",
+      "isAutoStartFocus": "",
+      "isAutoEnterFocusMode": "true",
+      "isAutoPlayAmbient": ""
+    },
+    "CognitoIdentityServiceProvider.[REDACTED_USER].accessToken": "[REDACTED]",
+    "wonderspace_pref_lastUsedSpotify": "https://open.spotify.com/playlist/1buR1viIOgrYIWWX4j14gL?si=5c53573abcab44ec",
+    "onboarding_variant": "shortened_v1",
+    "CognitoIdentityServiceProvider.[REDACTED_USER].clockDrift": "",
+    "wonderspace_pref_ambientVol": {
+      "state": {
+        "rain": "true",
+        "campfire": "",
+        "birds": "",
+        "waves": "",
+        "keyboard": "[REDACTED]",
+        "thunder": "",
+        "cafe": "",
+        "windChimes": "",
+        "singingBowl": "",
+        "whiteNoise": "",
+        "crickets": ""
+      },
+      "vol": {
+        "rain": "50",
+        "campfire": "50",
+        "birds": "50",
+        "waves": "50",
+        "keyboard": "[REDACTED]",
+        "thunder": "50",
+        "cafe": "50",
+        "windChimes": "50",
+        "singingBowl": "50",
+        "whiteNoise": "50",
+        "crickets": "50"
+      }
+    },
+    "lastExternalReferrerTime": "1780789476811",
+    "CognitoIdentityServiceProvider.[REDACTED_USER].refreshToken": "[REDACTED]",
+    "wonderspace_notifSeenState": {
+      "id": "[REDACTED]",
+      "createdAt": "2026-06-06T22:16:07.437Z",
+      "pomoMergeNotif": "",
+      "autoArchive": "",
+      "autoMinify": "",
+      "focAmbGuide": "true",
+      "pomoIntroPrompt": "",
+      "minifyChromeWarning": "",
+      "updatedAt": "2026-06-06T22:21:58.196Z",
+      "liveBgPrompt": "",
+      "focModeNotif": "true",
+      "eventGuide": ""
+    },
+    "wonderspace_mood_journal": [
+      [
+        "2026-06-06",
+        {
+          "owner": "[REDACTED]",
+          "uAt": "2026-06-06T23:37:38.840Z",
+          "d": "2026-06-06",
+          "cAt": "2026-06-06T22:26:13.738Z",
+          "id": "[REDACTED]",
+          "e": [
+            {
+              "ts": "3:26 PM",
+              "c": "🍵 Focused on ⚜ Focus Session ⚜ for 4Min 23Sec .",
+              "s": [],
+              "m": {
+                "⚡": "1"
+              }
+            },
+            {
+              "m": {
+                "⚡": "1"
+              },
+              "ts": "3:26 PM",
+              "c": "✅ Completed ⚜ Session on 06 Jun '26 ⚜ with a 3Sec  focus session!",
+              "s": []
+            },
+            {
+              "c": "✅ Completed ⚜ Focus Session ⚜ with a 59Min  focus session!",
+              "ts": "4:37 PM",
+              "s": [],
+              "m": {
+                "⚡": "1"
+              }
+            }
+          ]
+        }
+      ]
+    ],
+    "wonderspace_stats_todoStats": {
+      "totalTaskCount": "",
+      "totalCatCount": ""
+    },
+    "wonderspace_pref_generalSettings": {
+      "isAutoEnterFocusMode": "true",
+      "isAutoPlayAmbient": "true",
+      "isSystemSound": "true",
+      "systemSoundVol": "50",
+      "isAutoMinify": "true",
+      "isSocialBarVisible": "true"
+    },
+    "google_ama_config": [
+      null,
+      [],
+      [
+        "1780875877253"
+      ],
+      "20260603_083652",
+      [],
+      [
+        [
+          [
+            [
+              null,
+              "4",
+              null,
+              [],
+              null,
+              null,
+              "DIV.cardsWrapper>DIV.row>DIV.col>A>DIV.card.cardDisplay>DIV.row.cardContentCol.no-gutters>DIV>DIV.card-body.cardText>P.card-text"
+            ],
+            [
+              null,
+              null,
+              null,
+              []
+            ]
+          ],
+          [
+            [
+              null,
+              null,
+              null,
+              [],
+              null,
+              null,
+              "DIV.notice>DIV.row>DIV"
+            ],
+            [
+              null,
+              null,
+              null,
+              [],
+              null,
+              null,
+              "P"
+            ],
+            null,
+            [
+              null,
+              null,
+              null,
+              [],
+              null,
+              null,
+              "P"
+            ]
+          ],
+          [
+            [
+              null,
+              "2",
+              null,
+              [],
+              null,
+              null,
+              "DIV.cardsWrapper>DIV.row>DIV.col>A>DIV.card.cardDisplay>DIV.row.cardContentCol.no-gutters>DIV>DIV.card-body.cardText>P.card-text"
+            ],
+            [
+              null,
+              null,
+              null,
+              []
+            ]
+          ],
+          [
+            [
+              null,
+              "",
+              null,
+              [],
+              null,
+              null,
+              "DIV.cardsWrapper>DIV.row>DIV.col>A>DIV.card.cardDisplay>DIV.row.cardContentCol.no-gutters>DIV>DIV.card-body.cardText>P.card-text"
+            ],
+            [
+              null,
+              null,
+              null,
+              []
+            ]
+          ],
+          [
+            [
+              null,
+              null,
+              null,
+              [],
+              null,
+              null,
+              "DIV.mainContent"
+            ],
+            [
+              null,
+              null,
+              null,
+              [],
+              null,
+              null,
+              "P"
+            ],
+            null,
+            [
+              null,
+              null,
+              null,
+              [],
+              null,
+              null,
+              "H1,H3,H5,P"
+            ]
+          ],
+          [
+            [
+              null,
+              "5",
+              null,
+              [],
+              null,
+              null,
+              "DIV.cardsWrapper>DIV.row>DIV.col>A>DIV.card.cardDisplay>DIV.row.cardContentCol.no-gutters>DIV>DIV.card-body.cardText>P.card-text"
+            ],
+            [
+              null,
+              null,
+              null,
+              []
+            ]
+          ],
+          [
+            [
+              null,
+              "3",
+              null,
+              [],
+              null,
+              null,
+              "DIV.cardsWrapper>DIV.row>DIV.col>A>DIV.card.cardDisplay>DIV.row.cardContentCol.no-gutters>DIV>DIV.card-body.cardText>P.card-text"
+            ],
+            [
+              null,
+              null,
+              null,
+              []
+            ]
+          ],
+          [
+            [
+              null,
+              "1",
+              null,
+              [],
+              null,
+              null,
+              "DIV.cardsWrapper>DIV.row>DIV.col>A>DIV.card.cardDisplay>DIV.row.cardContentCol.no-gutters>DIV>DIV.card-body.cardText>P.card-text"
+            ],
+            [
+              null,
+              null,
+              null,
+              []
+            ]
+          ]
+        ]
+      ],
+      [],
+      [
+        null,
+        [
+          [
+            "1",
+            "1vp",
+            [
+              [
+                "4",
+                "2vp",
+                "2vp"
+              ],
+              [
+                "6",
+                "3vp",
+                "3vp"
+              ]
+            ],
+            "8",
+            "1vp",
+            "0.30000001",
+            [
+              "0.2vp",
+              "0vp",
+              "2"
+            ]
+          ],
+          [
+            "2",
+            "300px",
+            [
+              [
+                "4",
+                "600px",
+                "600px"
+              ],
+              [
+                "6",
+                "900px",
+                "900px"
+              ]
+            ],
+            "8",
+            "300px",
+            "0.30000001",
+            [
+              "60px",
+              "0px",
+              "2"
+            ]
+          ]
+        ]
+      ],
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        ""
+      ],
+      null,
+      null,
+      [
+        "1",
+        null,
+        null,
+        []
+      ],
+      null,
+      [
+        ""
+      ],
+      null,
+      null,
+      [
+        "1780687786855"
+      ],
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      [
+        [
+          "Toggle toolbar expansion",
+          "Toggle privacy and legal settings display",
+          "Dismiss privacy and legal settings display"
+        ]
+      ]
+    ],
+    "CognitoIdentityServiceProvider.[REDACTED_USER].idToken": "[REDACTED]"
+  },
+  "sessionStorage": {}
+}

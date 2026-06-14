@@ -1,0 +1,30 @@
+[
+  {
+    "category": "user-facing-message",
+    "value": "invalid block type"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "invalid length/literal"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "invalid distance"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "invalid UTF-8 data"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "invalid zip data"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Adding invalid event"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "==typeof P[n])try{const t=P[n](e);postMessage({id:r,method:n,success:!0,response:t})}catch(t){postMessage({id:r,method:n,success:!1,response:t.message}),console.error(t)}}),postMessage({id:void 0,method:"
+  }
+]

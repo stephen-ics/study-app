@@ -1,0 +1,150 @@
+[
+  {
+    "category": "feature-flag",
+    "value": "CLOSURE_FLAGS"
+  },
+  {
+    "category": "user-facing-message",
+    "value": ");function Oa(a,b){a.id_734||(a.id_734={});a.id_734.severity=b};let Pa=void 0,Qa;function Ra(a){if(Qa)throw Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ");Qa=b=>{t.setTimeout(()=>{a(b)},0)}}function Sa(a){if(Qa)try{Qa(a)}catch(b){throw b.cause=a,b;}}function Ta(a){a=Error(a);Oa(a,"
+  },
+  {
+    "category": "user-facing-message",
+    "value": ",Error(b+String(a));return a}function jb(a){a.cf=!0;return a}let hb=void 0;var kb=jb(a=>typeof a==="
+  },
+  {
+    "category": "user-facing-message",
+    "value": ")b=new a;else{b=JSON.parse(b);if(!Array.isArray(b))throw Error("
+  },
+  {
+    "category": "graphql",
+    "value": "}};function md(a=document){a=a.querySelector?.("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ",b)};var pd=class{constructor(a){this.g=a}toString(){return this.g}};function qd(a){var b=rd`* { pointer-events: none; }`;if(b instanceof pd)b=b.g;else throw Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ";g=(f=hd())?f.createHTML(g):g;g=new ld(g);if(d.nodeType===1&&/^(script|style)$/i.test(d.tagName))throw Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ");if(g instanceof ld)g=g.g;else throw Error("
+  },
+  {
+    "category": "graphql",
+    "value": "),function(b,c,d){return c+d.toUpperCase()})};function xd(a){if(Ba()&&bd()){var b=Vc(a);if(b){a=yd()===0;var c=!!b.document.querySelector('meta[name=viewport][content*="
+  },
+  {
+    "category": "user-facing-message",
+    "value": "error"
+  },
+  {
+    "category": "url",
+    "value": "https://pagead2.googlesyndication.com/pagead/gen_204?id=rcs_1"
+  },
+  {
+    "category": "url",
+    "value": "https://"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "jserror"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "}}function sf(a,b){try{He({m:Qe(a instanceof Error?a:Error(String(a))),b:(Fb(C(b,1))??0)||null,v:(Jc(b,2)??"
+  },
+  {
+    "category": "url",
+    "value": "https://pagead2.googlesyndication.com/pagead/ping"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "),a.length==4&&parseFloat(a[3])<.5)?!0:!1}function ah(){Da(bh,a=>{a.J=null;a.G=null})}function ch(a){if(!a.I.ownerDocument)throw Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ");a.I.appendChild(c);b=a.l.g(c);if(!b)throw a.I.removeChild(c),Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ";default:throw Error("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ");var il=class{constructor(a,b,c=null,d=null,e=null,f=null,g=null,k=null,h=null,n=null,l=null,m=null){this.G=a;this.Ka=b;this.Z=c;this.g=d;this.H=e;this.ka=f;this.Da=g;this.A=k;this.B=h;this.j=n;this.l=l;this.F=m}size(){return this.Ka}};var jl=class extends Error{constructor(a="
+  },
+  {
+    "category": "user-facing-message",
+    "value": ";Error.captureStackTrace?Error.captureStackTrace(this,jl):this.stack=Error().stack||"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid data-ad-layout value: "
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Unknown error"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "adError"
+  },
+  {
+    "category": "url",
+    "value": "http://www.w3.org/2000/svg"
+  },
+  {
+    "category": "storage",
+    "value": "__storage_test__"
+  },
+  {
+    "category": "url",
+    "value": "https://googleads.g.doubleclick.net"
+  },
+  {
+    "category": "graphql",
+    "value": "}function zs(a){return Array.from(a.document.querySelectorAll("
+  },
+  {
+    "category": "graphql",
+    "value": ")).some(b=>ys(a,b)&&!(!b.currentSrc&&!b.src))||Array.from(a.document.querySelectorAll("
+  },
+  {
+    "category": "user-facing-message",
+    "value": "),n=hd();var e=n?n.createScript(h):h;var f=new nd(e);if(f instanceof nd)var g=f.g;else throw Error("
+  },
+  {
+    "category": "url",
+    "value": "https://pagead2.googlesyndication.com/pagead/gen_204?id=a_x_i&c=FLOATING_IFRAME_ADSENSE&env=${b}&dn=&dos=&ov=&av=&rn="
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid responsive width from Matched Content slot ${b.google_ad_slot}: ${a}. Please ensure to put this Matched Content slot into a non-zero width div container."
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid data-ad-layout-key value: ${f}"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid height: height=${f}"
+  },
+  {
+    "category": "url",
+    "value": "https://pagead2.googlesyndication.com/pagead/js/err_rep.js"
+  },
+  {
+    "category": "url",
+    "value": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"
+  },
+  {
+    "category": "url",
+    "value": "https://pagead2.googlesyndication.com/pagead/gen_204?id=a_x&xt=GENERIC_COLLAPSE_BUTTON&c=FLOATING_IFRAME_ADSENSE&env=${c}&dn=&dos=&ov=&av=&rn="
+  }
+]

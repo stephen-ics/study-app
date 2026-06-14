@@ -1,0 +1,18 @@
+[
+  {
+    "category": "route-or-api-path",
+    "value": "/.*$"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Script error"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Syntax error"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "error"
+  }
+]

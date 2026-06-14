@@ -1,0 +1,34 @@
+[
+  {
+    "category": "feature-flag",
+    "value": "CLOSURE_FLAGS"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "about:invalid#zClosurez"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "error"
+  },
+  {
+    "category": "url",
+    "value": "https://"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "Invalid listener argument"
+  },
+  {
+    "category": "user-facing-message",
+    "value": ");if(c instanceof ab)if(c instanceof ab)b=c.g;else throw Error("
+  },
+  {
+    "category": "graphql",
+    "value": ")&&(a=!0,this.H&&K(g,13)&&ec(f));L(g,11)>0&&(c=!0);K(g,12)&&(e=!0);K(g,14)&&(k=!0);M(g,4)===3&&(d=!0)}f=[];this.h&&f.push(this.h);!b&&f.push(...this.m);R.body&&Vb(f);K(this.data,13)&&tb(()=>{var g=R.body.querySelectorAll("
+  },
+  {
+    "category": "url",
+    "value": "https://${a}/pagead/gen_204?id=jca&jc=23&version=${b}&sample=0.01"
+  }
+]

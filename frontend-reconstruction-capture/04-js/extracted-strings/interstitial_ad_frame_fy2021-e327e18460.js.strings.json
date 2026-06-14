@@ -1,0 +1,54 @@
+[
+  {
+    "category": "feature-flag",
+    "value": "CLOSURE_FLAGS"
+  },
+  {
+    "category": "user-facing-message",
+    "value": ")b=new a;else{b=JSON.parse(b);if(!Array.isArray(b))throw Error("
+  },
+  {
+    "category": "graphql",
+    "value": ")===String(a)?b:document.querySelector(`[data-jc="
+  },
+  {
+    "category": "user-facing-message",
+    "value": "]`)};var gb=class{constructor(a,b){this.error=a;this.meta={};this.context=b.context;this.msg=b.message||"
+  },
+  {
+    "category": "url",
+    "value": "https://"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "jserror"
+  },
+  {
+    "category": "storage",
+    "value": ")}catch{}})}function Ob(a){if(a.F||I(a.config,2))return!0;var b=!0,c=Pb(a);c&&(b=c>=36E5);if(b)try{a.g.localStorage.removeItem("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ")}}else this.i?.notifyError("
+  },
+  {
+    "category": "storage",
+    "value": ",this.B);var a=this.m=Date.now();if(!I(this.config,2)&&!this.F)try{this.g.localStorage.setItem("
+  },
+  {
+    "category": "storage",
+    "value": "storage"
+  },
+  {
+    "category": "user-facing-message",
+    "value": "},1),a.O?.l(),a.m?a.dismiss(8):a.i?a.i.notifyError("
+  },
+  {
+    "category": "user-facing-message",
+    "value": ")}};db=24;var jc=fb(24,document.currentScript);if(jc==null)throw Error("
+  },
+  {
+    "category": "url",
+    "value": "https://${d&&d.getAttribute(\"data-jc-rcd\")===\"true\"?\"pagead2.googlesyndication-cn.com\":\"pagead2.googlesyndication.com\"}/pagead/gen_204?id=jca&jc=24&version=${eb(24)}&sample=0.01"
+  }
+]

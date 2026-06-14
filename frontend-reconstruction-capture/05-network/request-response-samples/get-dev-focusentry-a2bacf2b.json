@@ -1,0 +1,23 @@
+{
+  "method": "GET",
+  "path": "/dev/FocusEntry",
+  "queryParamNames": [
+    "userID",
+    "startDate",
+    "endDate",
+    "owner"
+  ],
+  "statuses": [
+    200
+  ],
+  "relatedRoutes": [
+    "unknown"
+  ],
+  "requestBody": null,
+  "responseBody": null,
+  "responseSchema": null,
+  "authRequirement": "unknown; captured in browser context without storing token",
+  "pagination": "not observed",
+  "sortingFiltering": "observed hint",
+  "uploadDownload": "not observed"
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "category": "user-facing-message",
+    "value": "error"
+  },
+  {
+    "category": "graphql",
+    "value": "?a:document.querySelector('[data-jc="
+  },
+  {
+    "category": "graphql",
+    "value": "]')};var t=document;function u(){for(var a=t.querySelectorAll("
+  },
+  {
+    "category": "url",
+    "value": "https://"
+  },
+  {
+    "category": "route-or-api-path",
+    "value": "/pagead/gen_204?id=jca&jc=26&version="
+  }
+]
